@@ -52,8 +52,30 @@ export function validatePack(pack: Pack): string[] {
     if (q.timeLimitSec !== null && !(q.timeLimitSec >= 5 && q.timeLimitSec <= 120)) {
       errors.push(`${where}: timeLimitSec must be 5–120 or null`);
     }
+    if (q.image !== undefined && !isPictureUrl(q.image)) {
+      errors.push(`${where}: image must be an https:// URL or a path on this site like /pictures/x.png`);
+    }
   }
   return errors;
+}
+
+/**
+ * Picture URLs a question may point at: https:// (http:// only for local testing on
+ * localhost), or a file served by the web app itself ("/pictures/x.png").
+ * Anything else, like javascript:, data: or protocol-relative //host URLs, is refused.
+ */
+export function isPictureUrl(value: unknown): boolean {
+  if (typeof value !== "string") return false;
+  const url = value.trim();
+  if (!url || /[\s\\]/.test(url) || /[\u0000-\u001f]/.test(url)) return false;
+  if (url.startsWith("/")) return !url.startsWith("//");
+  try {
+    const parsed = new URL(url);
+    if (parsed.protocol === "https:") return true;
+    return parsed.protocol === "http:" && ["localhost", "127.0.0.1", "[::1]"].includes(parsed.hostname);
+  } catch {
+    return false;
+  }
 }
 
 // ---------------------------------------------------------------- conversion & selection
@@ -62,7 +84,7 @@ export function toGameQuestion(q: PackQuestion): Question {
   return {
     id: q.id,
     category: q.category,
-    prompt: q.image ? { text: q.text, media: { kind: "image", url: q.image } } : { text: q.text },
+    prompt: q.image && isPictureUrl(q.image) ? { text: q.text, media: { kind: "image", url: q.image } } : { text: q.text },
     response: { kind: "choice", options: q.options, correct: q.correct },
     mode: "turn",
     difficulty: q.difficulty,

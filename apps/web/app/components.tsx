@@ -180,6 +180,51 @@ export function Board({ view, onPick }: { view: PublicState; onPick?: (cardId: s
   );
 }
 
+/**
+ * Same rule as the pack validator (packages/question-bank isPictureUrl), repeated here because
+ * the web app doesn't depend on that package: https://, http:// on localhost, or "/path".
+ */
+function isPictureUrl(url: string): boolean {
+  const value = url.trim();
+  if (!value || /[\s\\]/.test(value)) return false;
+  if (value.startsWith("/")) return !value.startsWith("//");
+  try {
+    const parsed = new URL(value);
+    if (parsed.protocol === "https:") return true;
+    return parsed.protocol === "http:" && ["localhost", "127.0.0.1", "[::1]"].includes(parsed.hostname);
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * The picture of a picture question, framed like the game's grey cards.
+ * If the URL is unsafe or the picture fails to load, nothing is shown: the question reads as text only.
+ */
+function QuestionPicture({ url }: { url: string }) {
+  const [failed, setFailed] = useState(false);
+  const img = useRef<HTMLImageElement>(null);
+  useEffect(() => {
+    // A picture that failed before React attached onError (e.g. from cache) is caught here.
+    if (img.current?.complete && img.current.naturalWidth === 0) setFailed(true);
+  }, []);
+  if (failed || !isPictureUrl(url)) return null;
+  return (
+    <figure className="picture">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        className="media"
+        src={url}
+        alt=""
+        decoding="async"
+        referrerPolicy="no-referrer"
+        onError={() => setFailed(true)}
+        ref={img}
+      />
+    </figure>
+  );
+}
+
 // ---------------------------------------------------------------- question
 
 export function QuestionPanel({
@@ -204,10 +249,7 @@ export function QuestionPanel({
         <span className="stake">{money(phase.stake)}</span>
         {secondsLeft !== null && <span className={`timer ${secondsLeft <= 5 ? "hurry" : ""}`}>{secondsLeft}</span>}
       </header>
-      {current.prompt.media?.kind === "image" && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img className="media" src={current.prompt.media.url} alt="" />
-      )}
+      {current.prompt.media?.kind === "image" && <QuestionPicture key={current.id} url={current.prompt.media.url} />}
       <h2>{current.prompt.text}</h2>
       <p className={`who ${stealing ? "steal" : ""}`}>
         {stealing ? "Robo: " : "Responde: "}

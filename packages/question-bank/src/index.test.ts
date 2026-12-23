@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { BOARD_COLUMNS } from "@family-party/game-core";
-import { PACKS, catalog, selectQuestions, toGameQuestion, validatePack, type Pack } from "./index";
+import { PACKS, catalog, isPictureUrl, selectQuestions, toGameQuestion, validatePack, type Pack, type PackQuestion } from "./index";
 import { decodeUnityIntList, importUnityAsset } from "./unity";
 
 describe("built-in packs", () => {
@@ -88,5 +88,41 @@ describe("Unity importer", () => {
     expect(avatar!.text).toContain("Avatar: The Last Airbender?");          // folded line joined
     expect(avatar!.options[avatar!.correct[0]!]).toBe("Obito Uchiha");
     expect(avatar!.points).toBe(200);
+  });
+});
+
+describe("picture questions", () => {
+  const base: PackQuestion = { id: "p", category: "Fotos", text: "¿Quién es?", options: ["x", "y"], correct: [0], difficulty: 1, timeLimitSec: 20, stealable: true };
+  const packWith = (image?: unknown): Pack => ({
+    id: "fotos",
+    name: "Fotos",
+    description: "",
+    questions: [{ ...base, ...(image !== undefined && { image: image as string }) }],
+  });
+
+  it("questions without a picture stay text only", () => {
+    expect(validatePack(packWith())).toEqual([]);
+    expect(toGameQuestion(base).prompt).toEqual({ text: "¿Quién es?" });
+  });
+
+  it("a picture URL becomes the prompt's image", () => {
+    expect(validatePack(packWith("https://example.com/abuela.jpg"))).toEqual([]);
+    expect(validatePack(packWith("/pictures/abuela.png"))).toEqual([]);
+    expect(toGameQuestion({ ...base, image: "https://example.com/abuela.jpg" }).prompt).toEqual({
+      text: "¿Quién es?",
+      media: { kind: "image", url: "https://example.com/abuela.jpg" },
+    });
+  });
+
+  it.each(["javascript:alert(1)", "data:image/png;base64,AAAA", "//example.com/x.png", "http://example.com/x.png", "pictures/x.png", "", 42])(
+    "rejects %j as a picture URL",
+    (bad) => {
+      expect(isPictureUrl(bad)).toBe(false);
+      expect(validatePack(packWith(bad))).toEqual([expect.stringContaining("image must be")]);
+    },
+  );
+
+  it("allows http only on localhost, for local testing", () => {
+    expect(isPictureUrl("http://localhost:3000/pictures/x.png")).toBe(true);
   });
 });

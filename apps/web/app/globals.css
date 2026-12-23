@@ -393,7 +393,35 @@ input {
 .host .question h2 { font-size: var(--t2); min-height: 5em; padding: 32px; }
 .question .who { margin: 0; color: var(--muted); }
 .question .who.steal { color: var(--gold); }
-.question .media { max-width: 100%; max-height: 40vh; align-self: center; }
+/* picture question: the photo sits in a grey "print" frame, like the cards and portrait frames */
+.question .picture {
+  margin: 0;
+  align-self: center;
+  max-width: 100%;
+  padding: 8px;
+  background: var(--card);
+  box-shadow:
+    0 0 0 4px var(--frame),
+    inset -4px -4px 0 rgba(0, 0, 0, 0.15),
+    6px 6px 0 rgba(0, 0, 0, 0.3);
+}
+.question .media {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: min(28dvh, 230px);
+  object-fit: contain;
+  image-rendering: auto;   /* photos, not sprites: keep them smooth */
+  background: var(--maroon-deep);
+}
+.host .question .picture { padding: 12px; }
+.host .question .media { max-height: min(27dvh, 250px); }
+.phone .question .media { max-height: min(23dvh, 190px); }
+/* Stacked answers on narrow phones: leave less room to the picture so the answers stay in view. */
+@media (max-width: 480px) { .phone .question .media { max-height: min(18dvh, 150px); } }
+/* With a picture, the text slab doesn't need its tall minimum height. */
+.question:has(.picture) h2 { min-height: 0; }
 
 .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 @media (max-width: 480px) { .options { grid-template-columns: 1fr; } }
