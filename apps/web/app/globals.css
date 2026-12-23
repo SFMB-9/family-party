@@ -634,6 +634,90 @@ input {
   .nerds-detail p { font-size: var(--t1); }
 }
 
+/* ── The host screen on a TV browser with a short viewport ─────────────────────
+   Fire TV's Silk lays pages out at about 960×540 CSS px (1080p canvas, DPR 2), and less
+   with its bar showing. Under 1000px wide the game stacks the scoreboard under the board,
+   and the host sizes are made for 720p and up, so the board, answers and settings panels
+   ran off the bottom: the screen looked zoomed in. On short, wide screens keep the
+   scoreboard beside the game and use tighter vertical spacing. Widths up to 600px keep
+   the phone rules below. */
+@media (max-height: 640px) and (min-width: 601px) {
+  .shell.host { padding: 12px 24px; gap: 10px; }
+  .host .logo { font-size: 24px; }
+
+  /* Home */
+  .hero { margin: 2vh 0 1vh; }
+
+  /* Lobby and its settings panels */
+  .lobby { margin: 12px -24px -12px; }
+  .lobby-join, .lobby-roster { padding: 16px 24px; gap: 10px; }
+  .lobby-roster { gap: 14px; }
+  .room-code.huge { font-size: 72px; padding: 4px 16px; }
+  .roster { gap: 6px 10px; }
+  .roster li { gap: 3px; }
+  .lobby-roster:has(.rules-panel) { padding: 12px 24px; }
+  .rules-panel { gap: 6px; }
+  /* Rules: give the settings side more width and tighten the buttons so each rule stays on one line. */
+  .lobby:has(.rules-panel) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .host .rules-panel { width: 100%; }
+  .host .choice { grid-template-columns: 140px 1fr; gap: 8px; }
+  .rules-panel .btn.small { padding: 6px 10px; min-height: 30px; }
+  .rules-panel .chip { padding: 5px 10px; }
+  .seat-section { padding-bottom: 6px; }
+  .panel-footer { padding-top: 6px; }
+  .rules-panel .tabs .tab { padding: 6px 16px; }
+  .rules-panel .hint { line-height: 1.1; }
+  .shell.host:has(.rules-panel) { padding-top: 6px; }
+  .shell.host:has(.rules-panel) .top { min-height: 0; }
+  .lobby:has(.rules-panel) { margin-top: 6px; }
+  .lobby-roster:has(.rules-panel) { padding-top: 8px; padding-bottom: 0; }
+  /* Still too tall (Silk with its bar showing, ~500px): the settings scroll inside their panel,
+     and Restablecer / Volver stay pinned at the bottom of it. */
+  .lobby-roster:has(.rules-panel) { max-height: calc(100dvh - 80px); overflow-y: auto; }
+  .lobby-roster .rules-panel .panel-footer { position: sticky; bottom: 0; background: var(--sage); padding-bottom: 8px; }
+  .packs { max-height: none; }
+
+  /* Board and question: scoreboard stays on the right */
+  .game { grid-template-columns: minmax(0, 1fr) 240px; gap: 16px; }
+  .host .category { min-height: 2.6em; }
+  .host .timer { font-size: 48px; }
+  .question { gap: 10px; }
+  .host .question h2 { min-height: 0; padding: 16px 24px; }
+  .host .option { padding: 12px 16px; min-height: 60px; }
+  .host .question .picture { padding: 8px; }
+  .host .question .media { max-height: min(15dvh, 80px); }
+  /* Picture beside the question text instead of above it: saves a row, and the picture can be bigger. */
+  .host .main-col:has(.picture) .question { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 20px; align-items: center; }
+  .host .question:has(.picture) > header, .host .question:has(.picture) > .who, .host .question:has(.picture) > .options { grid-column: 1 / -1; }
+  .host .question:has(.picture) > .picture { grid-column: 1; grid-row: 2; }
+  .host .question:has(.picture) > h2 { grid-column: 2; grid-row: 2; align-self: stretch; display: flex; align-items: center; min-width: 0; }
+  .host .question:has(.picture) .media { max-height: min(24dvh, 130px); }
+  .host .question:has(.picture) { gap: 8px; }
+  .host .question:has(.picture) .option { padding: 8px 16px; min-height: 52px; }
+  .host .main-col:has(.picture) { gap: 8px; }
+  @media (max-height: 500px) {
+    .shell.host { padding-top: 6px; padding-bottom: 6px; }
+    .host .question .media, .host .question:has(.picture) .media { max-height: min(20dvh, 100px); }
+  }
+
+  /* Podium */
+  .podium { gap: 14px; margin-top: 0; }
+  .host .podium .trophy { width: 64px; height: 64px; }
+  .host .podium .name, .host .podium .score { font-size: 24px; }
+}
+
+/* ── Picture questions on a host screen that isn't tall ───────────────────────
+   A picture stacked above the question needs about 850px of height: at 1280×720 (Silk on
+   some Fire TV models, laptops) and 1366×768 the bottom answers ran off the screen. Put the
+   picture beside the question text instead, as on short TV screens. */
+@media (max-height: 860px) and (min-width: 601px) {
+  .host .main-col:has(.picture) .question { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 24px; align-items: center; }
+  .host .question:has(.picture) > header, .host .question:has(.picture) > .who, .host .question:has(.picture) > .options { grid-column: 1 / -1; }
+  .host .question:has(.picture) > .picture { grid-column: 1; grid-row: 2; max-width: 45%; }
+  .host .question:has(.picture) > .picture .media { max-width: 100%; }
+  .host .question:has(.picture) > h2 { grid-column: 2; grid-row: 2; align-self: stretch; display: flex; align-items: center; min-width: 0; }
+}
+
 /* ── The host screen on a phone ──────────────────────────────────────────────
    The host page is sized for a TV. Opened on a phone (the host plays from it, or taps
    the link inside Instagram), the TV sizes forced the page wider than the screen and
