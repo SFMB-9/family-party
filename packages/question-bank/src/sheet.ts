@@ -5,18 +5,19 @@
  * and a web editor can use the very same rules later.
  *
  * Columns (header names are matched ignoring case, accents and spaces):
- *   Categoría | Pregunta | Correcta | Incorrecta 1 … Incorrecta 5 | Dificultad | Segundos | Robable
+ *   Categoría | Pregunta | Correcta | Incorrecta 1 … Incorrecta 5 | Dificultad | Segundos | Robable | Imagen
+ * Imagen is optional: a picture URL (https) or a path on this site, shown with the question.
  * Only Pregunta, Correcta and one Incorrecta are required. Everything else falls back to SHEET_DEFAULTS,
  * and an empty Categoría repeats the one above it. The game shuffles options when it deals,
  * so the correct answer can always go in its own column.
  */
 import type { Difficulty } from "@family-party/game-core";
-import { validatePack, type Pack, type PackQuestion } from "./pack";
+import { isPictureUrl, validatePack, type Pack, type PackQuestion } from "./pack";
 
 /** What an empty cell means. Matches most of the classic pack. */
 export const SHEET_DEFAULTS = { category: "General", difficulty: 1 as Difficulty, timeLimitSec: 20, stealable: true };
 
-export const SHEET_HEADERS = ["Categoría", "Pregunta", "Correcta", "Incorrecta 1", "Incorrecta 2", "Incorrecta 3", "Incorrecta 4", "Incorrecta 5", "Dificultad", "Segundos", "Robable"];
+export const SHEET_HEADERS = ["Categoría", "Pregunta", "Correcta", "Incorrecta 1", "Incorrecta 2", "Incorrecta 3", "Incorrecta 4", "Incorrecta 5", "Dificultad", "Segundos", "Robable", "Imagen"];
 
 export interface SheetResult {
   pack: Pack;
@@ -70,6 +71,7 @@ const COLUMNS = {
   difficulty: ["dificultad", "difficulty", "nivel"],
   time: ["segundos", "tiempo", "time", "seconds", "timelimit"],
   stealable: ["robable", "robo", "stealable", "steal"],
+  image: ["imagen", "image", "foto", "picture", "imageurl", "pictureurl", "urlimagen"],
 } satisfies Record<string, string[]>;
 type Column = keyof typeof COLUMNS;
 const WRONG = /^(incorrecta|opcion|otra|wrong)(\d)$/;
@@ -153,6 +155,10 @@ export function sheetToPack(rows: string[][], meta: { id: string; name: string; 
     else if (NO.has(s)) stealable = false;
     else problems.push(`robable debe ser "sí" o "no" (dice "${cell(col.stealable)}")`);
 
+    // Optional picture. No column or an empty cell: a text-only question, exactly as before.
+    const image = cell(col.image);
+    if (image && !isPictureUrl(image)) problems.push(`la imagen debe ser un enlace https o una ruta que empiece con / (dice "${image}")`);
+
     if (problems.length) {
       errors.push(`${line}: ${problems.join("; ")}.`);
       continue;
@@ -178,6 +184,7 @@ export function sheetToPack(rows: string[][], meta: { id: string; name: string; 
       timeLimitSec,
       stealable,
     };
+    if (image) q.image = image;
     pack.questions.push(q);
   }
 

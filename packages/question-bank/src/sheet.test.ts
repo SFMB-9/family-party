@@ -76,6 +76,51 @@ describe("sheetToPack", () => {
   });
 });
 
+describe("Imagen column", () => {
+  const HEAD = "Categoría,Pregunta,Correcta,Incorrecta 1,Dificultad,Segundos,Robable";
+  const ROWS = ["Viajes,¿Capital de Perú?,Lima,Quito,2,30,no", ",¿Capital de Chile?,Santiago,Lima,,,", "A,Otra,x,y,1,20,sí"];
+
+  it("imports spreadsheets without an Imagen column exactly as before", () => {
+    const { pack, errors, notes } = build([HEAD, ...ROWS].join("\n") + "\n");
+    expect(errors).toEqual([]);
+    expect(pack.questions).toHaveLength(3);
+    for (const q of pack.questions) expect("image" in q).toBe(false);
+    expect(notes).toEqual(["1 sin categoría: usé la de la fila de arriba (o \"General\")", "1 sin dificultad: 1", "1 sin segundos: 20", "1 sin robable: sí"]);
+  });
+
+  it("adding an empty Imagen column changes nothing", () => {
+    const plain = build([HEAD, ...ROWS].join("\n") + "\n");
+    const withCol = build([HEAD + ",Imagen", ...ROWS.map((r) => r + ",")].join("\n") + "\n");
+    expect(withCol).toEqual(plain);
+  });
+
+  it("sets image only on rows that have one, and accepts Google Drive picture links", () => {
+    const drive = "https://lh3.googleusercontent.com/d/1xM_cpFO4mPcTQERJqFFsq1cGYP5RqjMQ";
+    const { pack, errors } = build(
+      [HEAD + ",Imagen", ROWS[0] + "," + drive, ROWS[1] + ",", ROWS[2] + ",/pictures/otra.jpg"].join("\n") + "\n",
+    );
+    expect(errors).toEqual([]);
+    expect(pack.questions.map((q) => q.image)).toEqual([drive, undefined, "/pictures/otra.jpg"]);
+    expect("image" in pack.questions[1]!).toBe(false);
+  });
+
+  it("matches the Imagen header loosely", () => {
+    const { pack, errors } = build("Pregunta,Correcta,Incorrecta 1,FOTO\n¿Qué es?,A,B,https://example.com/a.png\n");
+    expect(errors).toEqual([]);
+    expect(pack.questions[0]!.image).toBe("https://example.com/a.png");
+  });
+
+  it("reports an invalid picture URL with the row number", () => {
+    const { errors } = build(
+      [HEAD + ",Imagen", ROWS[0] + ",javascript:alert(1)", ROWS[1] + ",http://example.com/a.jpg", ROWS[2] + ","].join("\n") + "\n",
+    );
+    expect(errors).toEqual([
+      'Fila 2: la imagen debe ser un enlace https o una ruta que empiece con / (dice "javascript:alert(1)").',
+      'Fila 3: la imagen debe ser un enlace https o una ruta que empiece con / (dice "http://example.com/a.jpg").',
+    ]);
+  });
+});
+
 describe("slugify", () => {
   it("makes ids from names", () => {
     expect(slugify("Familia Milanés — 2026!")).toBe("familia-milanes-2026");
