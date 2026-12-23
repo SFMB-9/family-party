@@ -14,6 +14,7 @@ import { useCountdown } from "../../lib/useCountdown";
 import { tokenStore } from "../../lib/storage";
 import { useRoom } from "../../lib/useRoom";
 import { BRAND } from "../../brand";
+import { JoinQr } from "../../join-qr";
 
 /** The shared screen: TV in the living room, or a Discord screen share. */
 export default function HostPage() {
@@ -122,6 +123,7 @@ export default function HostPage() {
             <div className="lobby-join">
               <p className="pixel-title">Únete desde tu celular</p>
               <CopyText className="join-url" text={joinUrl} copy={joinLink} label="el enlace para unirse" />
+              <JoinQr url={joinLink} />
               <p className="hint">o abre la página principal y escribe el código</p>
               <CopyText className="room-code huge" text={code} label="el código de la sala" />
             </div>

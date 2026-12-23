@@ -869,3 +869,36 @@ input {
   .host .question:has(.picture) .timer { font-size: 40px; }
   .host .main-col:has(.picture) .question { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); row-gap: 6px; }
 }
+
+/* ── Lobby QR code: scan the join link with a phone instead of typing it ── */
+.join-qr {
+  width: min(260px, 32vh);
+  aspect-ratio: 1;
+  background: #fff;
+  padding: 6px;
+  box-sizing: border-box;
+  box-shadow:
+    0 0 0 4px var(--frame),
+    6px 6px 0 rgba(0, 0, 0, 0.3);
+}
+.join-qr svg { display: block; width: 100%; height: 100%; shape-rendering: crispEdges; }
+@media (max-height: 640px) and (min-width: 601px) {
+  .join-qr { width: min(220px, 36vh); padding: 4px; }
+  .lobby-join:has(.join-qr) { gap: 6px; }
+}
+@media (max-width: 600px) { .join-qr { width: min(220px, 60vw); } }
+/* Short TV screens: the QR code sits beside the big room code, so the whole join panel
+   (title, link, QR, code) fits without scrolling. */
+@media (max-height: 640px) and (min-width: 601px) {
+  .lobby-join:has(.join-qr) { display: grid; grid-template-columns: auto auto; align-content: center; justify-content: center; column-gap: 16px; row-gap: 6px; padding-left: 12px; padding-right: 12px; }
+  .lobby-join:has(.join-qr) > .pixel-title,
+  .lobby-join:has(.join-qr) > .join-url,
+  .lobby-join:has(.join-qr) > .hint { grid-column: 1 / -1; }
+  .lobby-join:has(.join-qr) > .hint { grid-column: 1; grid-row: 4; justify-self: center; max-width: 200px; }
+  .lobby-join:has(.join-qr) > .join-qr { grid-column: 1; grid-row: 3; justify-self: center; width: min(190px, 36vh); }
+  .lobby-join:has(.join-qr) > .room-code.huge { grid-column: 2; grid-row: 3 / 5; align-self: center; font-size: 56px; padding: 4px 0; }
+}
+@media (max-height: 520px) and (min-width: 601px) {
+  .lobby-join:has(.join-qr) > .join-qr { width: min(176px, 34vh); }
+  .lobby-join:has(.join-qr) > .room-code.huge { font-size: 56px; }
+}
