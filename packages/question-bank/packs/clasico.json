@@ -1,7 +1,7 @@
 {
   "id": "clasico",
   "name": "Clásico",
-  "description": "Trivia general en siete categorías. Incluye preguntas públicas del Maratón Milanés original.",
+  "description": "Trivia general en nueve categorías, dos de ellas con imágenes (Arte y Animales). Incluye preguntas públicas del Maratón Milanés original.",
   "questions": [
     {
       "id": "cultura-general-01",
@@ -2978,6 +2978,654 @@
       "difficulty": 5,
       "timeLimitSec": 20,
       "stealable": true
+    },
+    {
+      "id": "arte-01",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Leonardo da Vinci",
+        "Miguel Ángel",
+        "Rafael",
+        "Tiziano"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-01.jpg"
+    },
+    {
+      "id": "arte-02",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Vincent van Gogh",
+        "Claude Monet",
+        "Paul Cézanne",
+        "Paul Gauguin"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-02.jpg"
+    },
+    {
+      "id": "arte-03",
+      "category": "Arte",
+      "text": "¿Cómo se llama este cuadro de Botticelli?",
+      "options": [
+        "El nacimiento de Venus",
+        "La primavera",
+        "El rapto de Europa",
+        "Las tres Gracias"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-03.jpg"
+    },
+    {
+      "id": "arte-04",
+      "category": "Arte",
+      "text": "¿Qué escena pintó Leonardo en este mural?",
+      "options": [
+        "La última cena",
+        "Las bodas de Caná",
+        "La Anunciación",
+        "El sermón de la montaña"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-04.jpg"
+    },
+    {
+      "id": "arte-05",
+      "category": "Arte",
+      "text": "¿Cómo se conoce este cuadro de Vermeer?",
+      "options": [
+        "La joven de la perla",
+        "La encajera",
+        "La lechera",
+        "Mujer leyendo una carta"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-05.jpg"
+    },
+    {
+      "id": "arte-06",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Diego Velázquez",
+        "Francisco de Goya",
+        "El Greco",
+        "Bartolomé Murillo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-06.jpg"
+    },
+    {
+      "id": "arte-07",
+      "category": "Arte",
+      "text": "¿En qué lugar está este fresco de Miguel Ángel?",
+      "options": [
+        "La Capilla Sixtina",
+        "La Basílica de San Pedro",
+        "La Galería Uffizi",
+        "El Museo del Louvre"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-07.jpg"
+    },
+    {
+      "id": "arte-08",
+      "category": "Arte",
+      "text": "¿Quién pintó esta serie de nenúfares?",
+      "options": [
+        "Claude Monet",
+        "Pierre-Auguste Renoir",
+        "Édouard Manet",
+        "Edgar Degas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-08.jpg"
+    },
+    {
+      "id": "arte-09",
+      "category": "Arte",
+      "text": "¿Quién hizo este grabado?",
+      "options": [
+        "Katsushika Hokusai",
+        "Utagawa Hiroshige",
+        "Kitagawa Utamaro",
+        "Sesshū Tōyō"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-09.jpg"
+    },
+    {
+      "id": "arte-10",
+      "category": "Arte",
+      "text": "¿Quién pintó esta obra, una de sus «pinturas negras»?",
+      "options": [
+        "Francisco de Goya",
+        "Diego Velázquez",
+        "El Greco",
+        "Caravaggio"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-10.jpg"
+    },
+    {
+      "id": "arte-11",
+      "category": "Arte",
+      "text": "¿Quién pintó este tríptico?",
+      "options": [
+        "El Bosco",
+        "Pieter Brueghel el Viejo",
+        "Alberto Durero",
+        "Jan van Eyck"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-11.jpg"
+    },
+    {
+      "id": "arte-12",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Frans Hals",
+        "Pedro Pablo Rubens"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-12.jpg"
+    },
+    {
+      "id": "arte-13",
+      "category": "Arte",
+      "text": "Este cuadro de Monet le dio nombre a un movimiento. ¿A cuál?",
+      "options": [
+        "Impresionismo",
+        "Expresionismo",
+        "Fauvismo",
+        "Puntillismo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-13.jpg"
+    },
+    {
+      "id": "arte-14",
+      "category": "Arte",
+      "text": "¿Qué retrata este cuadro de Goya?",
+      "options": [
+        "Los fusilamientos en Madrid en 1808",
+        "La batalla de Trafalgar",
+        "La toma de la Bastilla",
+        "La rendición de Granada"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-14.jpg"
+    },
+    {
+      "id": "arte-15",
+      "category": "Arte",
+      "text": "¿A qué movimiento pertenece este cuadro de Caspar David Friedrich?",
+      "options": [
+        "Romanticismo",
+        "Barroco",
+        "Neoclasicismo",
+        "Realismo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-15.jpg"
+    },
+    {
+      "id": "arte-16",
+      "category": "Arte",
+      "text": "¿Quién pintó este retrato en 1434?",
+      "options": [
+        "Jan van Eyck",
+        "El Bosco",
+        "Hans Holbein",
+        "Alberto Durero"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-16.jpg"
+    },
+    {
+      "id": "arte-17",
+      "category": "Arte",
+      "text": "¿Con qué técnica pintó Seurat este cuadro?",
+      "options": [
+        "Puntillismo",
+        "Sfumato",
+        "Claroscuro",
+        "Fresco"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-17.jpg"
+    },
+    {
+      "id": "arte-18",
+      "category": "Arte",
+      "text": "¿Quién pintó este paisaje inglés?",
+      "options": [
+        "John Constable",
+        "William Turner",
+        "Thomas Gainsborough",
+        "John Everett Millais"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/arte-18.jpg"
+    },
+    {
+      "id": "animales-01",
+      "category": "Animales",
+      "text": "¿Cómo se llama este anfibio que solo vive en México?",
+      "options": [
+        "Ajolote",
+        "Salamandra tigre",
+        "Tritón",
+        "Rana arborícola"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-01.jpg"
+    },
+    {
+      "id": "animales-02",
+      "category": "Animales",
+      "text": "¿Qué animal es, el roedor más grande del mundo?",
+      "options": [
+        "Capibara",
+        "Castor",
+        "Marmota",
+        "Puercoespín"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-02.jpg"
+    },
+    {
+      "id": "animales-03",
+      "category": "Animales",
+      "text": "¿Qué animal es?",
+      "options": [
+        "Dragón de Komodo",
+        "Iguana verde",
+        "Monstruo de Gila",
+        "Cocodrilo del Nilo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-03.jpg"
+    },
+    {
+      "id": "animales-04",
+      "category": "Animales",
+      "text": "¿Qué ave es, sagrada para mayas y aztecas?",
+      "options": [
+        "Quetzal",
+        "Guacamaya",
+        "Tucán",
+        "Colibrí"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-04.jpg"
+    },
+    {
+      "id": "animales-05",
+      "category": "Animales",
+      "text": "Este mamífero pone huevos. ¿Cómo se llama?",
+      "options": [
+        "Ornitorrinco",
+        "Castor",
+        "Nutria",
+        "Topo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-05.jpg"
+    },
+    {
+      "id": "animales-06",
+      "category": "Animales",
+      "text": "¿Qué animal es, pariente del caballo y del rinoceronte?",
+      "options": [
+        "Tapir",
+        "Oso hormiguero",
+        "Pecarí",
+        "Jabalí"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-06.jpg"
+    },
+    {
+      "id": "animales-07",
+      "category": "Animales",
+      "text": "¿En qué país vive este marsupial, el quokka?",
+      "options": [
+        "Australia",
+        "Nueva Zelanda",
+        "Madagascar",
+        "Indonesia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-07.jpg"
+    },
+    {
+      "id": "animales-08",
+      "category": "Animales",
+      "text": "Este okapi parece pariente de la cebra, pero ¿de qué animal lo es?",
+      "options": [
+        "Jirafa",
+        "Cebra",
+        "Caballo",
+        "Antílope"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-08.jpg"
+    },
+    {
+      "id": "animales-09",
+      "category": "Animales",
+      "text": "¿Qué animal es, el «unicornio del mar»?",
+      "options": [
+        "Narval",
+        "Beluga",
+        "Morsa",
+        "Delfín rosado"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-09.jpg"
+    },
+    {
+      "id": "animales-10",
+      "category": "Animales",
+      "text": "¿Qué animal es, el único mamífero cubierto de escamas?",
+      "options": [
+        "Pangolín",
+        "Armadillo",
+        "Oso hormiguero",
+        "Equidna"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-10.jpg"
+    },
+    {
+      "id": "animales-11",
+      "category": "Animales",
+      "text": "Esta mariposa pasa el invierno en bosques de México. ¿En qué estados?",
+      "options": [
+        "Michoacán y Estado de México",
+        "Chiapas y Oaxaca",
+        "Jalisco y Nayarit",
+        "Sonora y Chihuahua"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-11.jpg"
+    },
+    {
+      "id": "animales-12",
+      "category": "Animales",
+      "text": "¿De qué país es símbolo esta ave?",
+      "options": [
+        "Nueva Zelanda",
+        "Australia",
+        "Chile",
+        "Sudáfrica"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-12.jpg"
+    },
+    {
+      "id": "animales-13",
+      "category": "Animales",
+      "text": "¿Qué ave es?",
+      "options": [
+        "Picozapato",
+        "Marabú",
+        "Pelícano",
+        "Garza goliat"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-13.jpg"
+    },
+    {
+      "id": "animales-14",
+      "category": "Animales",
+      "text": "¿En qué isla vive este mono narigudo?",
+      "options": [
+        "Borneo",
+        "Madagascar",
+        "Java",
+        "Sri Lanka"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-14.jpg"
+    },
+    {
+      "id": "animales-15",
+      "category": "Animales",
+      "text": "¿Qué ave es, considerada de las más peligrosas del mundo?",
+      "options": [
+        "Casuario",
+        "Emú",
+        "Avestruz",
+        "Ñandú"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-15.jpg"
+    },
+    {
+      "id": "animales-16",
+      "category": "Animales",
+      "text": "¿Qué animal es, con ojos más grandes que su cerebro?",
+      "options": [
+        "Tarsero",
+        "Lémur",
+        "Loris perezoso",
+        "Gálago"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-16.jpg"
+    },
+    {
+      "id": "animales-17",
+      "category": "Animales",
+      "text": "¿Qué animal es, el mayor depredador de Madagascar?",
+      "options": [
+        "Fosa",
+        "Ocelote",
+        "Civeta",
+        "Mangosta"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-17.jpg"
+    },
+    {
+      "id": "animales-18",
+      "category": "Animales",
+      "text": "¿Qué animal es, famoso por su nariz enorme?",
+      "options": [
+        "Antílope saiga",
+        "Ñu",
+        "Gacela de Thomson",
+        "Íbice"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/animales-18.jpg"
     }
   ]
 }
