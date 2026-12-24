@@ -107,7 +107,12 @@ img { image-rendering: pixelated; }
   padding: 16px;
   gap: 14px;
 }
-.shell.host { max-width: 1360px; padding: 24px 32px; }
+.shell.host { max-width: 1360px; padding: 24px 32px; container: host / inline-size; }
+/* Small TV browsers (Silk on a Fire TV lays pages out at 960×540): useFitToScreen zooms the
+   whole screen down until it fits, overlays included. The shell's min-height would otherwise
+   count as content and keep the zoom from ever growing back. */
+.stage.fit .shell.host { zoom: var(--fit, 1); min-height: 0; box-sizing: border-box; width: var(--fit-w, auto); max-width: none; }
+.stage.fit .overlay > * { zoom: var(--fit, 1); }
 
 .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 
@@ -326,7 +331,9 @@ input {
 
 .game { display: grid; grid-template-columns: 1fr 320px; gap: 24px; align-items: start; }
 .main-col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
-@media (max-width: 1000px) { .game { grid-template-columns: 1fr; } }
+/* A container query, not a media query: on a zoomed TV screen the shell is wider than the viewport.
+   936px = the old 1000px viewport breakpoint minus the shell's 32px side padding, so unzoomed screens stack exactly as before. */
+@container host (max-width: 936px) { .game { grid-template-columns: 1fr; } }
 
 .banner { margin: 0; padding: 12px 16px; background: var(--panel); text-align: center; font-size: 12px; text-transform: uppercase; line-height: 1.6; }
 .banner.mine { background: var(--gold); color: #1a1400; }
@@ -393,7 +400,35 @@ input {
 .host .question h2 { font-size: var(--t2); min-height: 5em; padding: 32px; }
 .question .who { margin: 0; color: var(--muted); }
 .question .who.steal { color: var(--gold); }
-.question .media { max-width: 100%; max-height: 40vh; align-self: center; }
+/* picture question: the photo sits in a grey "print" frame, like the cards and portrait frames */
+.question .picture {
+  margin: 0;
+  align-self: center;
+  max-width: 100%;
+  padding: 8px;
+  background: var(--card);
+  box-shadow:
+    0 0 0 4px var(--frame),
+    inset -4px -4px 0 rgba(0, 0, 0, 0.15),
+    6px 6px 0 rgba(0, 0, 0, 0.3);
+}
+.question .media {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: min(28dvh, 230px);
+  object-fit: contain;
+  image-rendering: auto;   /* photos, not sprites: keep them smooth */
+  background: var(--maroon-deep);
+}
+.host .question .picture { padding: 12px; }
+.host .question .media { max-height: min(27dvh, 250px); }
+.phone .question .media { max-height: min(23dvh, 190px); }
+/* Stacked answers on narrow phones: leave less room to the picture so the answers stay in view. */
+@media (max-width: 480px) { .phone .question .media { max-height: min(18dvh, 150px); } }
+/* With a picture, the text slab doesn't need its tall minimum height. */
+.question:has(.picture) h2 { min-height: 0; }
 
 .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 @media (max-width: 480px) { .options { grid-template-columns: 1fr; } }
@@ -606,6 +641,90 @@ input {
   .nerds-detail p { font-size: var(--t1); }
 }
 
+/* ── The host screen on a TV browser with a short viewport ─────────────────────
+   Fire TV's Silk lays pages out at about 960×540 CSS px (1080p canvas, DPR 2), and less
+   with its bar showing. Under 1000px wide the game stacks the scoreboard under the board,
+   and the host sizes are made for 720p and up, so the board, answers and settings panels
+   ran off the bottom: the screen looked zoomed in. On short, wide screens keep the
+   scoreboard beside the game and use tighter vertical spacing. Widths up to 600px keep
+   the phone rules below. */
+@media (max-height: 640px) and (min-width: 601px) {
+  .shell.host { padding: 12px 24px; gap: 10px; }
+  .host .logo { font-size: 24px; }
+
+  /* Home */
+  .hero { margin: 2vh 0 1vh; }
+
+  /* Lobby and its settings panels */
+  .lobby { margin: 12px -24px -12px; }
+  .lobby-join, .lobby-roster { padding: 16px 24px; gap: 10px; }
+  .lobby-roster { gap: 14px; }
+  .room-code.huge { font-size: 72px; padding: 4px 16px; }
+  .roster { gap: 6px 10px; }
+  .roster li { gap: 3px; }
+  .lobby-roster:has(.rules-panel) { padding: 12px 24px; }
+  .rules-panel { gap: 6px; }
+  /* Rules: give the settings side more width and tighten the buttons so each rule stays on one line. */
+  .lobby:has(.rules-panel) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .host .rules-panel { width: 100%; }
+  .host .choice { grid-template-columns: 140px 1fr; gap: 8px; }
+  .rules-panel .btn.small { padding: 6px 10px; min-height: 30px; }
+  .rules-panel .chip { padding: 5px 10px; }
+  .seat-section { padding-bottom: 6px; }
+  .panel-footer { padding-top: 6px; }
+  .rules-panel .tabs .tab { padding: 6px 16px; }
+  .rules-panel .hint { line-height: 1.1; }
+  .shell.host:has(.rules-panel) { padding-top: 6px; }
+  .shell.host:has(.rules-panel) .top { min-height: 0; }
+  .lobby:has(.rules-panel) { margin-top: 6px; }
+  .lobby-roster:has(.rules-panel) { padding-top: 8px; padding-bottom: 0; }
+  /* Still too tall (Silk with its bar showing, ~500px): the settings scroll inside their panel,
+     and Restablecer / Volver stay pinned at the bottom of it. */
+  .lobby-roster:has(.rules-panel) { max-height: calc(100dvh - 80px); overflow-y: auto; }
+  .lobby-roster .rules-panel .panel-footer { position: sticky; bottom: 0; background: var(--sage); padding-bottom: 8px; }
+  .packs { max-height: none; }
+
+  /* Board and question: scoreboard stays on the right */
+  .game { grid-template-columns: minmax(0, 1fr) 240px; gap: 16px; }
+  .host .category { min-height: 2.6em; }
+  .host .timer { font-size: 48px; }
+  .question { gap: 10px; }
+  .host .question h2 { min-height: 0; padding: 16px 24px; }
+  .host .option { padding: 12px 16px; min-height: 60px; }
+  .host .question .picture { padding: 8px; }
+  .host .question .media { max-height: min(15dvh, 80px); }
+  /* Picture beside the question text instead of above it: saves a row, and the picture can be bigger. */
+  .host .main-col:has(.picture) .question { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 20px; align-items: center; }
+  .host .question:has(.picture) > header, .host .question:has(.picture) > .who, .host .question:has(.picture) > .options { grid-column: 1 / -1; }
+  .host .question:has(.picture) > .picture { grid-column: 1; grid-row: 2; }
+  .host .question:has(.picture) > h2 { grid-column: 2; grid-row: 2; align-self: stretch; display: flex; align-items: center; min-width: 0; }
+  .host .question:has(.picture) .media { max-height: min(24dvh, 130px); }
+  .host .question:has(.picture) { gap: 8px; }
+  .host .question:has(.picture) .option { padding: 8px 16px; min-height: 52px; }
+  .host .main-col:has(.picture) { gap: 8px; }
+  @media (max-height: 500px) {
+    .shell.host { padding-top: 6px; padding-bottom: 6px; }
+    .host .question .media, .host .question:has(.picture) .media { max-height: min(20dvh, 100px); }
+  }
+
+  /* Podium */
+  .podium { gap: 14px; margin-top: 0; }
+  .host .podium .trophy { width: 64px; height: 64px; }
+  .host .podium .name, .host .podium .score { font-size: 24px; }
+}
+
+/* ── Picture questions on a host screen that isn't tall ───────────────────────
+   A picture stacked above the question needs about 850px of height: at 1280×720 (Silk on
+   some Fire TV models, laptops) and 1366×768 the bottom answers ran off the screen. Put the
+   picture beside the question text instead, as on short TV screens. */
+@media (max-height: 860px) and (min-width: 601px) {
+  .host .main-col:has(.picture) .question { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 24px; align-items: center; }
+  .host .question:has(.picture) > header, .host .question:has(.picture) > .who, .host .question:has(.picture) > .options { grid-column: 1 / -1; }
+  .host .question:has(.picture) > .picture { grid-column: 1; grid-row: 2; max-width: 45%; }
+  .host .question:has(.picture) > .picture .media { max-width: 100%; }
+  .host .question:has(.picture) > h2 { grid-column: 2; grid-row: 2; align-self: stretch; display: flex; align-items: center; min-width: 0; }
+}
+
 /* ── The host screen on a phone ──────────────────────────────────────────────
    The host page is sized for a TV. Opened on a phone (the host plays from it, or taps
    the link inside Instagram), the TV sizes forced the page wider than the screen and
@@ -657,3 +776,156 @@ input {
 .late-join > .hint strong { color: var(--text-color); font-weight: normal; }
 .late-join .join { margin-top: 0; }
 .watch-row { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+
+/* ── Picture questions: the picture is the hero ───────────────────────────────
+   On the TV/host screen the picture fills a tall panel on the left (about 60% of the
+   question area, nearly the full height below the top bar). The category, stake, timer,
+   question text, whose turn it is and the answers sit beside it in a compact column, so
+   nothing runs off a short TV screen (Fire TV Silk lays pages out at about 960×540).
+   Text-only questions keep their layout. */
+@media (min-width: 601px) {
+  .host .game:has(.question .picture) { flex: 1 1 auto; min-height: 0; align-items: stretch; }
+  .host .main-col:has(.picture) { min-height: 0; }
+  .host .main-col:has(.picture) .question {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    grid-template-rows: auto auto auto minmax(0, 1fr);
+    column-gap: 24px;
+    row-gap: 12px;
+    align-items: start;
+  }
+  .host .question:has(.picture) > .picture {
+    grid-column: 1;
+    grid-row: 1 / -1;
+    align-self: stretch;
+    justify-self: stretch;
+    width: auto;
+    max-width: none;
+    min-width: 0;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+  }
+  /* Absolute, so the photo's own size never stretches the panel: it fits the panel instead. */
+  .host .question:has(.picture) > .picture { position: relative; background: none; box-shadow: none; padding: 0; }
+  .host .question:has(.picture) > .picture .media {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: auto;
+    height: auto;
+    max-width: calc(100% - 12px);
+    max-height: calc(100% - 12px);
+    object-fit: contain;
+    background: var(--card);
+    padding: 6px;
+    box-sizing: border-box;
+    box-shadow:
+      0 0 0 4px var(--frame),
+      inset -4px -4px 0 rgba(0, 0, 0, 0.15),
+      6px 6px 0 rgba(0, 0, 0, 0.3);
+  }
+  .host .question:has(.picture) > header { grid-column: 2; grid-row: 1; display: flex; flex-wrap: wrap; align-items: center; }
+  .host .question:has(.picture) > h2 {
+    grid-column: 2;
+    grid-row: 2;
+    display: block;
+    align-self: stretch;
+    min-width: 0;
+    min-height: 0;
+    padding: 16px 20px;
+    font-size: var(--t1h);
+  }
+  .host .question:has(.picture) > .who { grid-column: 2; grid-row: 3; }
+  .host .question:has(.picture) > .options { grid-column: 2; grid-row: 4; align-self: start; width: 100%; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .host .question:has(.picture) .option { font-size: var(--t1h); padding: 10px 14px; min-height: 52px; }
+  .host .question:has(.picture) .timer { font-size: 56px; }
+}
+/* Short screens (Fire TV Silk, laptops at 720p): tighter, so the side column fits beside the picture. */
+@media (min-width: 601px) and (max-height: 860px) {
+  .host .main-col:has(.picture) .question { column-gap: 20px; row-gap: 8px; }
+  .host .question:has(.picture) > h2 { padding: 12px 16px; }
+  .host .question:has(.picture) .option { padding: 8px 12px; min-height: 44px; }
+  .host .question:has(.picture) .timer { font-size: 44px; }
+}
+
+@media (min-width: 601px) and (max-height: 640px) {
+  .shell.host:has(.question .picture) { padding-top: 8px; padding-bottom: 8px; gap: 8px; }
+}
+
+/* Phones: give the picture more of the tall screen, keeping the answers in view. */
+.phone .question:has(.picture) { gap: 12px; }
+.phone .question .media { max-height: min(26dvh, 230px); }
+@media (max-width: 480px) { .phone .question .media { max-height: min(24dvh, 210px); } }
+@media (min-width: 601px) and (max-height: 520px) {
+  .shell.host:has(.question .picture) { padding-top: 4px; padding-bottom: 4px; gap: 4px; }
+  .host .main-col:has(.picture) .question { row-gap: 6px; }
+  .host .question:has(.picture) .option { padding: 6px 12px; min-height: 40px; }
+}
+/* Short TV screens: long questions wrap to 4 lines in the side column, so the answers go
+   two by two and the text a bit smaller; otherwise the last answers ran off the bottom. */
+@media (min-width: 601px) and (max-height: 640px) {
+  .host .question:has(.picture) > .options { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .host .question:has(.picture) .option { font-size: 22px; padding: 6px 8px; min-height: 40px; gap: 6px; }
+  .host .question:has(.picture) .letter { font-size: 12px; }
+  .host .question:has(.picture) > h2 { font-size: 24px; padding: 8px 12px; }
+  .host .question:has(.picture) .timer { font-size: 40px; }
+  .host .main-col:has(.picture) .question { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); row-gap: 6px; }
+}
+
+/* Horizontal photos on the TV: a side panel leaves them small, so the photo goes on top across
+   the whole question area, with the question below it and the answers two by two. Vertical
+   photos keep the side panel and one answer per row. */
+@media (min-width: 601px) {
+  .host .main-col:has(.picture.wide) .question { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto auto auto; }
+  .host .question:has(.picture.wide) > header { grid-column: 1 / -1; grid-row: 1; }
+  .host .question:has(.picture.wide) > .picture { grid-column: 1 / -1; grid-row: 2; min-height: 160px; }
+  .host .question:has(.picture.wide) > h2 { grid-column: 1 / -1; grid-row: 3; }
+  .host .question:has(.picture.wide) > .who { grid-column: 1 / -1; grid-row: 4; }
+  .host .question:has(.picture.wide) > .options { grid-column: 1 / -1; grid-row: 5; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* Vertical photos on short TV screens: answers stay one per row, as on bigger screens. If a long
+   question then runs past the bottom, the host screen zooms down to fit (useFitToScreen). */
+@media (min-width: 601px) and (max-height: 640px) {
+  .host .question:has(.picture:not(.wide)) > .options { grid-template-columns: minmax(0, 1fr); }
+}
+/* Phones: the photo is on the TV (remote players watch the stream), and here it pushed the
+   last answers below the screen while the timer ran. The phone stays a controller. */
+.phone .question .picture { display: none; }
+
+/* ── Lobby QR code: scan the join link with a phone instead of typing it ── */
+.join-qr {
+  width: min(260px, 32vh);
+  aspect-ratio: 1;
+  background: #fff;
+  padding: 6px;
+  box-sizing: border-box;
+  box-shadow:
+    0 0 0 4px var(--frame),
+    6px 6px 0 rgba(0, 0, 0, 0.3);
+}
+.join-qr svg { display: block; width: 100%; height: 100%; shape-rendering: crispEdges; }
+@media (max-height: 640px) and (min-width: 601px) {
+  .join-qr { width: min(220px, 36vh); padding: 4px; }
+  .lobby-join:has(.join-qr) { gap: 6px; }
+}
+@media (max-width: 600px) { .join-qr { width: min(220px, 60vw); } }
+/* Short TV screens: the QR code sits beside the big room code, so the whole join panel
+   (title, link, QR, code) fits without scrolling. */
+@media (max-height: 640px) and (min-width: 601px) {
+  .lobby-join:has(.join-qr) { display: grid; grid-template-columns: auto auto; align-content: center; justify-content: center; column-gap: 16px; row-gap: 6px; padding-left: 12px; padding-right: 12px; }
+  .lobby-join:has(.join-qr) > .pixel-title,
+  .lobby-join:has(.join-qr) > .join-url,
+  .lobby-join:has(.join-qr) > .hint { grid-column: 1 / -1; }
+  .lobby-join:has(.join-qr) > .hint { grid-column: 1; grid-row: 4; justify-self: center; max-width: 200px; }
+  .lobby-join:has(.join-qr) > .join-qr { grid-column: 1; grid-row: 3; justify-self: center; width: min(190px, 36vh); }
+  .lobby-join:has(.join-qr) > .room-code.huge { grid-column: 2; grid-row: 3 / 5; align-self: center; font-size: 56px; padding: 4px 0; }
+}
+@media (max-height: 520px) and (min-width: 601px) {
+  .lobby-join:has(.join-qr) > .join-qr { width: min(176px, 34vh); }
+  .lobby-join:has(.join-qr) > .room-code.huge { font-size: 56px; }
+}

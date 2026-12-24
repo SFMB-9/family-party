@@ -1,7 +1,7 @@
 "use client";
 
 import { useParams } from "next/navigation";
-import { useCallback, useEffect, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import {
   AfterGame, Announcement, Avatar, Board, ConfirmButton, ConnectionDot, CopyText, Podium, QuestionPanel, Reveal, RoomClosed, OptionsPanel,
   Roulette, RulesSummary, Scoreboard, WaitingLine, stageOf, useOpening, useServerNow, revealShowing,
@@ -11,9 +11,11 @@ import { describeError } from "../../lib/errors";
 /** Shown right under the code field instead, so the banner would only repeat it. */
 const UNLOCK_ERRORS = new Set(["BAD_CODE", "TOO_MANY_ATTEMPTS"]);
 import { useCountdown } from "../../lib/useCountdown";
+import { useFitToScreen } from "../../lib/useFitToScreen";
 import { tokenStore } from "../../lib/storage";
 import { useRoom } from "../../lib/useRoom";
 import { BRAND } from "../../brand";
+import { JoinQr } from "../../join-qr";
 
 /** The shared screen: TV in the living room, or a Discord screen share. */
 export default function HostPage() {
@@ -28,6 +30,9 @@ export default function HostPage() {
   const closeRules = useCallback(() => setEditingRules(false), []);
   const secondsLeft = useCountdown(state?.view.phase, clockOffset, send);
   const reveal = state?.view.reveal;
+  const stageRef = useRef<HTMLDivElement>(null);
+  const shellRef = useRef<HTMLElement>(null);
+  useFitToScreen(stageRef, shellRef, !!state && !missingConfig && status !== "not-found");
   const serverNow = useServerNow(clockOffset, !!reveal);
   // Tapping the reveal closes it on this screen only, like on a phone (the host may be playing from here).
   const [dismissed, setDismissed] = useState<number | null>(null);
@@ -102,8 +107,8 @@ export default function HostPage() {
   );
 
   return (
-    <div className="stage host-screen" data-stage={stageOf(view.phase)}>
-      <main className="shell host">
+    <div ref={stageRef} className="stage host-screen" data-stage={stageOf(view.phase)}>
+      <main ref={shellRef} className="shell host">
         <header className="top">
           <h1 className="logo">{BRAND}</h1>
           <CopyText className="room-code" text={code} label="el código de la sala" />
@@ -122,6 +127,7 @@ export default function HostPage() {
             <div className="lobby-join">
               <p className="pixel-title">Únete desde tu celular</p>
               <CopyText className="join-url" text={joinUrl} copy={joinLink} label="el enlace para unirse" />
+              <JoinQr url={joinLink} />
               <p className="hint">o abre la página principal y escribe el código</p>
               <CopyText className="room-code huge" text={code} label="el código de la sala" />
             </div>

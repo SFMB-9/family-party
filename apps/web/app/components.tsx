@@ -180,6 +180,56 @@ export function Board({ view, onPick }: { view: PublicState; onPick?: (cardId: s
   );
 }
 
+/**
+ * Same rule as the pack validator (packages/question-bank isPictureUrl), repeated here because
+ * the web app doesn't depend on that package: https://, http:// on localhost, or "/path".
+ */
+function isPictureUrl(url: string): boolean {
+  const value = url.trim();
+  if (!value || /[\s\\]/.test(value)) return false;
+  if (value.startsWith("/")) return !value.startsWith("//");
+  try {
+    const parsed = new URL(value);
+    if (parsed.protocol === "https:") return true;
+    return parsed.protocol === "http:" && ["localhost", "127.0.0.1", "[::1]"].includes(parsed.hostname);
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * The picture of a picture question, framed like the game's grey cards.
+ * If the URL is unsafe or the picture fails to load, nothing is shown: the question reads as text only.
+ */
+function QuestionPicture({ url }: { url: string }) {
+  const [failed, setFailed] = useState(false);
+  // Horizontal photos get their own TV layout (photo on top, answers 2×2 below); unknown until it loads.
+  const [wide, setWide] = useState(false);
+  const img = useRef<HTMLImageElement>(null);
+  const measure = (el: HTMLImageElement) => setWide(el.naturalWidth > el.naturalHeight * 1.15);
+  useEffect(() => {
+    // A picture that failed before React attached onError (e.g. from cache) is caught here, and one that loaded is measured.
+    const el = img.current;
+    if (el?.complete) el.naturalWidth === 0 ? setFailed(true) : measure(el);
+  }, []);
+  if (failed || !isPictureUrl(url)) return null;
+  return (
+    <figure className={wide ? "picture wide" : "picture"}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        className="media"
+        src={url}
+        alt=""
+        decoding="async"
+        referrerPolicy="no-referrer"
+        onLoad={(e) => measure(e.currentTarget)}
+        onError={() => setFailed(true)}
+        ref={img}
+      />
+    </figure>
+  );
+}
+
 // ---------------------------------------------------------------- question
 
 export function QuestionPanel({
@@ -204,10 +254,7 @@ export function QuestionPanel({
         <span className="stake">{money(phase.stake)}</span>
         {secondsLeft !== null && <span className={`timer ${secondsLeft <= 5 ? "hurry" : ""}`}>{secondsLeft}</span>}
       </header>
-      {current.prompt.media?.kind === "image" && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img className="media" src={current.prompt.media.url} alt="" />
-      )}
+      {current.prompt.media?.kind === "image" && <QuestionPicture key={current.id} url={current.prompt.media.url} />}
       <h2>{current.prompt.text}</h2>
       <p className={`who ${stealing ? "steal" : ""}`}>
         {stealing ? "Robo: " : "Responde: "}
