@@ -1,7 +1,7 @@
 {
   "id": "clasico",
   "name": "Clásico",
-  "description": "Trivia general en nueve categorías, dos de ellas con imágenes (Arte y Animales). Incluye preguntas públicas del Maratón Milanés original.",
+  "description": "Trivia general en once categorías, cuatro de ellas con imágenes (Arte, Animales, Banderas y Personajes). Incluye preguntas públicas del Maratón Milanés original.",
   "questions": [
     {
       "id": "cultura-general-01",
@@ -3626,6 +3626,654 @@
       "timeLimitSec": 20,
       "stealable": true,
       "image": "/pictures/clasico/animales-18.jpg"
+    },
+    {
+      "id": "banderas-01",
+      "category": "Banderas",
+      "text": "¿Qué animal está en el escudo de esta bandera?",
+      "options": [
+        "Un águila",
+        "Un jaguar",
+        "Un quetzal",
+        "Un coyote"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-01.png"
+    },
+    {
+      "id": "banderas-02",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Japón",
+        "Corea del Sur",
+        "China",
+        "Bangladés"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-02.png"
+    },
+    {
+      "id": "banderas-03",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Brasil",
+        "Portugal",
+        "Colombia",
+        "Jamaica"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-03.png"
+    },
+    {
+      "id": "banderas-04",
+      "category": "Banderas",
+      "text": "¿Qué hoja aparece en esta bandera?",
+      "options": [
+        "De arce",
+        "De roble",
+        "De olivo",
+        "De laurel"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-04.png"
+    },
+    {
+      "id": "banderas-05",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Argentina",
+        "Uruguay",
+        "Guatemala",
+        "Honduras"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-05.png"
+    },
+    {
+      "id": "banderas-06",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Corea del Sur",
+        "Japón",
+        "Taiwán",
+        "Vietnam"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-06.png"
+    },
+    {
+      "id": "banderas-07",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Suiza",
+        "Dinamarca",
+        "Austria",
+        "Noruega"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-07.png"
+    },
+    {
+      "id": "banderas-08",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Italia",
+        "Irlanda",
+        "México",
+        "Hungría"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-08.png"
+    },
+    {
+      "id": "banderas-09",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Jamaica",
+        "Tanzania",
+        "Zimbabue",
+        "Trinidad y Tobago"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-09.png"
+    },
+    {
+      "id": "banderas-10",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Sudáfrica",
+        "Kenia",
+        "Namibia",
+        "Zambia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-10.png"
+    },
+    {
+      "id": "banderas-11",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Turquía",
+        "Túnez",
+        "Pakistán",
+        "Argelia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-11.png"
+    },
+    {
+      "id": "banderas-12",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Grecia",
+        "Uruguay",
+        "Finlandia",
+        "Israel"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-12.png"
+    },
+    {
+      "id": "banderas-13",
+      "category": "Banderas",
+      "text": "¿De dónde es esta bandera?",
+      "options": [
+        "Chile",
+        "Texas",
+        "Cuba",
+        "Puerto Rico"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-13.png"
+    },
+    {
+      "id": "banderas-14",
+      "category": "Banderas",
+      "text": "Es la única bandera nacional que no es rectangular. ¿De qué país es?",
+      "options": [
+        "Nepal",
+        "Bután",
+        "Bangladés",
+        "Sri Lanka"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-14.png"
+    },
+    {
+      "id": "banderas-15",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Rumania",
+        "Chad",
+        "Andorra",
+        "Moldavia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-15.png"
+    },
+    {
+      "id": "banderas-16",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Bután",
+        "Nepal",
+        "Laos",
+        "Birmania"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-16.png"
+    },
+    {
+      "id": "banderas-17",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Mongolia",
+        "Kazajistán",
+        "Kirguistán",
+        "Tayikistán"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-17.png"
+    },
+    {
+      "id": "banderas-18",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Kirguistán",
+        "Mongolia",
+        "Uzbekistán",
+        "Turkmenistán"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/banderas-18.png"
+    },
+    {
+      "id": "personajes-01",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Nikola Tesla",
+        "Sigmund Freud"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-01.jpg"
+    },
+    {
+      "id": "personajes-02",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Mahatma Gandhi",
+        "Nelson Mandela",
+        "Jawaharlal Nehru",
+        "El dalái lama"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-02.jpg"
+    },
+    {
+      "id": "personajes-03",
+      "category": "Personajes",
+      "text": "¿Qué emperador francés retrató aquí Jacques-Louis David?",
+      "options": [
+        "Napoleón Bonaparte",
+        "Luis XIV",
+        "Carlomagno",
+        "Napoleón III"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-03.jpg"
+    },
+    {
+      "id": "personajes-04",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Benito Juárez",
+        "Porfirio Díaz",
+        "Lázaro Cárdenas",
+        "Venustiano Carranza"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-04.jpg"
+    },
+    {
+      "id": "personajes-05",
+      "category": "Personajes",
+      "text": "¿Quién es esta poeta de la Nueva España?",
+      "options": [
+        "Sor Juana Inés de la Cruz",
+        "Josefa Ortiz de Domínguez",
+        "Leona Vicario",
+        "Santa Teresa de Ávila"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-05.jpg"
+    },
+    {
+      "id": "personajes-06",
+      "category": "Personajes",
+      "text": "¿Qué reina de Egipto representa este busto?",
+      "options": [
+        "Cleopatra",
+        "Nefertiti",
+        "Hatshepsut",
+        "Nefertari"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-06.jpg"
+    },
+    {
+      "id": "personajes-07",
+      "category": "Personajes",
+      "text": "¿Quién es este revolucionario?",
+      "options": [
+        "Francisco Villa",
+        "Emiliano Zapata",
+        "Venustiano Carranza",
+        "Álvaro Obregón"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-07.jpg"
+    },
+    {
+      "id": "personajes-08",
+      "category": "Personajes",
+      "text": "¿Quién es este escritor?",
+      "options": [
+        "William Shakespeare",
+        "Miguel de Cervantes",
+        "Charles Dickens",
+        "Lope de Vega"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-08.jpg"
+    },
+    {
+      "id": "personajes-09",
+      "category": "Personajes",
+      "text": "¿Quién es este revolucionario?",
+      "options": [
+        "Emiliano Zapata",
+        "Francisco Villa",
+        "Francisco I. Madero",
+        "Álvaro Obregón"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-09.jpg"
+    },
+    {
+      "id": "personajes-10",
+      "category": "Personajes",
+      "text": "¿Qué teoría propuso este científico?",
+      "options": [
+        "La evolución por selección natural",
+        "La relatividad",
+        "La gravitación universal",
+        "La teoría atómica"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-10.jpg"
+    },
+    {
+      "id": "personajes-11",
+      "category": "Personajes",
+      "text": "¿Quién es, la primera persona en ganar dos premios Nobel?",
+      "options": [
+        "Marie Curie",
+        "Rosalind Franklin",
+        "Ada Lovelace",
+        "Lise Meitner"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-11.jpg"
+    },
+    {
+      "id": "personajes-12",
+      "category": "Personajes",
+      "text": "Este compositor siguió componiendo aunque se quedó sordo. ¿Quién es?",
+      "options": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Frédéric Chopin",
+        "Georg Friedrich Händel"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-12.jpg"
+    },
+    {
+      "id": "personajes-13",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Miguel Hidalgo",
+        "José María Morelos",
+        "Ignacio Allende",
+        "Vicente Guerrero"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-13.jpg"
+    },
+    {
+      "id": "personajes-14",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "René Descartes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-14.jpg"
+    },
+    {
+      "id": "personajes-15",
+      "category": "Personajes",
+      "text": "¿Quién es este compositor?",
+      "options": [
+        "Wolfgang Amadeus Mozart",
+        "Joseph Haydn",
+        "Johann Sebastian Bach",
+        "Antonio Salieri"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-15.jpg"
+    },
+    {
+      "id": "personajes-16",
+      "category": "Personajes",
+      "text": "¿Quién es este inventor?",
+      "options": [
+        "Nikola Tesla",
+        "Thomas Edison",
+        "Guglielmo Marconi",
+        "Alexander Graham Bell"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-16.jpg"
+    },
+    {
+      "id": "personajes-17",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Galileo Galilei",
+        "Nicolás Copérnico",
+        "Johannes Kepler",
+        "Tycho Brahe"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-17.jpg"
+    },
+    {
+      "id": "personajes-18",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Simón Bolívar",
+        "José de San Martín",
+        "Bernardo O'Higgins",
+        "Francisco de Miranda"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/clasico/personajes-18.jpg"
     }
   ]
 }
