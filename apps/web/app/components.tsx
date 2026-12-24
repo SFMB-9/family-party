@@ -203,14 +203,18 @@ function isPictureUrl(url: string): boolean {
  */
 function QuestionPicture({ url }: { url: string }) {
   const [failed, setFailed] = useState(false);
+  // Horizontal photos get their own TV layout (photo on top, answers 2×2 below); unknown until it loads.
+  const [wide, setWide] = useState(false);
   const img = useRef<HTMLImageElement>(null);
+  const measure = (el: HTMLImageElement) => setWide(el.naturalWidth > el.naturalHeight * 1.15);
   useEffect(() => {
-    // A picture that failed before React attached onError (e.g. from cache) is caught here.
-    if (img.current?.complete && img.current.naturalWidth === 0) setFailed(true);
+    // A picture that failed before React attached onError (e.g. from cache) is caught here, and one that loaded is measured.
+    const el = img.current;
+    if (el?.complete) el.naturalWidth === 0 ? setFailed(true) : measure(el);
   }, []);
   if (failed || !isPictureUrl(url)) return null;
   return (
-    <figure className="picture">
+    <figure className={wide ? "picture wide" : "picture"}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         className="media"
@@ -218,6 +222,7 @@ function QuestionPicture({ url }: { url: string }) {
         alt=""
         decoding="async"
         referrerPolicy="no-referrer"
+        onLoad={(e) => measure(e.currentTarget)}
         onError={() => setFailed(true)}
         ref={img}
       />

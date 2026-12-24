@@ -107,7 +107,12 @@ img { image-rendering: pixelated; }
   padding: 16px;
   gap: 14px;
 }
-.shell.host { max-width: 1360px; padding: 24px 32px; }
+.shell.host { max-width: 1360px; padding: 24px 32px; container: host / inline-size; }
+/* Small TV browsers (Silk on a Fire TV lays pages out at 960×540): useFitToScreen zooms the
+   whole screen down until it fits, overlays included. The shell's min-height would otherwise
+   count as content and keep the zoom from ever growing back. */
+.stage.fit .shell.host { zoom: var(--fit, 1); min-height: 0; box-sizing: border-box; width: var(--fit-w, auto); max-width: none; }
+.stage.fit .overlay > * { zoom: var(--fit, 1); }
 
 .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 
@@ -326,7 +331,9 @@ input {
 
 .game { display: grid; grid-template-columns: 1fr 320px; gap: 24px; align-items: start; }
 .main-col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
-@media (max-width: 1000px) { .game { grid-template-columns: 1fr; } }
+/* A container query, not a media query: on a zoomed TV screen the shell is wider than the viewport.
+   936px = the old 1000px viewport breakpoint minus the shell's 32px side padding, so unzoomed screens stack exactly as before. */
+@container host (max-width: 936px) { .game { grid-template-columns: 1fr; } }
 
 .banner { margin: 0; padding: 12px 16px; background: var(--panel); text-align: center; font-size: 12px; text-transform: uppercase; line-height: 1.6; }
 .banner.mine { background: var(--gold); color: #1a1400; }
@@ -869,6 +876,26 @@ input {
   .host .question:has(.picture) .timer { font-size: 40px; }
   .host .main-col:has(.picture) .question { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); row-gap: 6px; }
 }
+
+/* Horizontal photos on the TV: a side panel leaves them small, so the photo goes on top across
+   the whole question area, with the question below it and the answers two by two. Vertical
+   photos keep the side panel and one answer per row. */
+@media (min-width: 601px) {
+  .host .main-col:has(.picture.wide) .question { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto auto auto; }
+  .host .question:has(.picture.wide) > header { grid-column: 1 / -1; grid-row: 1; }
+  .host .question:has(.picture.wide) > .picture { grid-column: 1 / -1; grid-row: 2; min-height: 160px; }
+  .host .question:has(.picture.wide) > h2 { grid-column: 1 / -1; grid-row: 3; }
+  .host .question:has(.picture.wide) > .who { grid-column: 1 / -1; grid-row: 4; }
+  .host .question:has(.picture.wide) > .options { grid-column: 1 / -1; grid-row: 5; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* Vertical photos on short TV screens: answers stay one per row, as on bigger screens. If a long
+   question then runs past the bottom, the host screen zooms down to fit (useFitToScreen). */
+@media (min-width: 601px) and (max-height: 640px) {
+  .host .question:has(.picture:not(.wide)) > .options { grid-template-columns: minmax(0, 1fr); }
+}
+/* Phones: the photo is on the TV (remote players watch the stream), and here it pushed the
+   last answers below the screen while the timer ran. The phone stays a controller. */
+.phone .question .picture { display: none; }
 
 /* ── Lobby QR code: scan the join link with a phone instead of typing it ── */
 .join-qr {
