@@ -14,6 +14,21 @@ describe("built-in packs", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
+  it("the picture pack can fill a full board for up to 8 players, counting each picture once", () => {
+    const pack = PACKS.find((p) => p.id === "imagenes")!;
+    const pictures = new Map<string, Set<string>>();
+    for (const q of pack.questions) pictures.set(q.category, (pictures.get(q.category) ?? new Set()).add(q.image!));
+    expect([...pictures.values()].filter((s) => s.size >= 8).length).toBeGreaterThanOrEqual(BOARD_COLUMNS);
+  });
+
+  it("Clásico has no pictures and every Imágenes question has one that the web app serves", () => {
+    expect(PACKS.find((p) => p.id === "clasico")!.questions.some((q) => q.image)).toBe(false);
+    for (const q of PACKS.find((p) => p.id === "imagenes")!.questions) {
+      expect(q.image, q.id).toMatch(/^\/pictures\/imagenes\/[a-z]+-\d{2}\.(jpg|png)$/);
+      expect(() => readFileSync(new URL(`../../../apps/web/public${q.image}`, import.meta.url)), q.image).not.toThrow();
+    }
+  });
+
   it("the classic pack can fill a full board for up to 8 players", () => {
     const perCategory = catalog().find((p) => p.id === "clasico")!.categories;
     expect(perCategory.filter((c) => c.count >= 8).length).toBeGreaterThanOrEqual(BOARD_COLUMNS);

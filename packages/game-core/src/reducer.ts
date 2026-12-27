@@ -151,6 +151,10 @@ function start(state: GameState, action: ActionOf<"START">): ReduceResult {
 
   // In later rounds, questions nobody has seen yet go first; repeats only top up.
   const seen = new Set(state.played);
+  // Pictures already shown in an earlier round: another question about the same picture comes after fresh ones.
+  const seenMedia = new Set(action.questions.filter((q) => seen.has(q.id)).map(mediaOf).filter((m): m is string => !!m));
+  // One picture per board: two questions about the same picture would give each other away.
+  const usedMedia = new Set<string>();
   const freshFirst = (list: Question[]) => [
     ...shuffle(list.filter((q) => !seen.has(q.id)), rng),
     ...shuffle(list.filter((q) => seen.has(q.id)), rng),
@@ -165,7 +169,7 @@ function start(state: GameState, action: ActionOf<"START">): ReduceResult {
 
   if (rules.mixed) {
     // No category columns: any questions, shuffled across a columns × rows grid.
-    const cells = shuffle(freshFirst(action.questions).slice(0, rules.columns * rows), rng);
+    const cells = shuffle(onePerPicture(freshFirst(action.questions), usedMedia).slice(0, rules.columns * rows), rng);
     if (cells.length === 0) return fail("NOT_ENOUGH_QUESTIONS");
     cells.forEach((q, i) => deal(q, i % rules.columns, `cell-${i}`));
   } else {
@@ -177,17 +181,18 @@ function start(state: GameState, action: ActionOf<"START">): ReduceResult {
       byCategory.set(q.category, list);
     }
 
-    // Keep categories that can fill a whole column.
+    // Keep categories that can fill a whole column. Questions that share a picture count once,
+    // since only one of them can be on the board.
     // Sorted so the result doesn't depend on the order questions arrived in.
     const qualifying = [...byCategory.keys()]
-      .filter((c) => byCategory.get(c)!.length >= rows)
+      .filter((c) => distinctCount(byCategory.get(c)!) >= rows)
       .sort();
 
     const columns = shuffle(qualifying, rng).slice(0, rules.columns);
     if (columns.length === 0) return fail("NOT_ENOUGH_QUESTIONS");
 
     columns.forEach((category, column) => {
-      ladder(freshFirst(byCategory.get(category)!), rows, seen, rng).forEach((q, row) => deal(q, column, `${category}-${row}`));
+      ladder(freshFirst(byCategory.get(category)!), rows, seen, rng, usedMedia, seenMedia).forEach((q, row) => deal(q, column, `${category}-${row}`));
     });
   }
 
@@ -206,18 +211,59 @@ function start(state: GameState, action: ActionOf<"START">): ReduceResult {
  * unseen question of that difficulty, else the nearest one; a repeat only when nothing fresh is left.
  * `pool` comes shuffled, so ties keep the deal random.
  */
-export function ladder(pool: Question[], rows: number, seen: Set<QuestionId>, random: () => number = Math.random): Question[] {
-  const left = [...pool];
+export function ladder(
+  pool: Question[],
+  rows: number,
+  seen: Set<QuestionId>,
+  random: () => number = Math.random,
+  usedMedia: Set<string> = new Set(),
+  seenMedia: Set<string> = new Set(),
+): Question[] {
+  // A question whose picture is already on the board can't be dealt: the two would give each other away.
+  const left = pool.filter((q) => !usedMedia.has(mediaOf(q) ?? ""));
   const picked: Question[] = [];
   const slice = 5 / rows; // difficulties as the range [0.5, 5.5)
   for (let row = 0; row < rows && left.length > 0; row++) {
     const target = Math.min(5, Math.max(1, Math.round(0.5 + (row + random()) * slice)));
     let best = 0;
-    const score = (q: Question) => (seen.has(q.id) ? 10 : 0) + Math.abs(q.difficulty - target);
+    const score = (q: Question) =>
+      (seen.has(q.id) ? 10 : 0) + (seenMedia.has(mediaOf(q) ?? "") ? 3 : 0) + Math.abs(q.difficulty - target);
     for (let i = 1; i < left.length; i++) if (score(left[i]!) < score(left[best]!)) best = i;
-    picked.push(left.splice(best, 1)[0]!);
+    const q = left.splice(best, 1)[0]!;
+    picked.push(q);
+    const media = mediaOf(q);
+    if (media) {
+      usedMedia.add(media);
+      for (let i = left.length - 1; i >= 0; i--) if (mediaOf(left[i]!) === media) left.splice(i, 1);
+    }
   }
   return picked.sort((a, b) => stakeOf(a) - stakeOf(b));
+}
+
+/** The picture (or other media) a question shows, if any. Questions that share one share this URL. */
+export const mediaOf = (q: Question): string | undefined => q.prompt.media?.url;
+
+/** How many questions of this list can be on one board: questions sharing a picture count once. */
+export function distinctCount(list: Question[]): number {
+  const media = new Set<string>();
+  let plain = 0;
+  for (const q of list) {
+    const m = mediaOf(q);
+    if (m) media.add(m);
+    else plain++;
+  }
+  return plain + media.size;
+}
+
+/** Keeps list order, dropping any question whose picture is already used (and marking the ones it keeps). */
+function onePerPicture(list: Question[], usedMedia: Set<string>): Question[] {
+  return list.filter((q) => {
+    const m = mediaOf(q);
+    if (!m) return true;
+    if (usedMedia.has(m)) return false;
+    usedMedia.add(m);
+    return true;
+  });
 }
 
 // ---------------------------------------------------------------- play

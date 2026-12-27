@@ -990,3 +990,52 @@ describe("ladder (dealing a column)", () => {
     }
   });
 });
+
+describe("one question per picture on a board", () => {
+  // Several questions about the same picture, at different values (the $100 and the $500 Mona Lisa).
+  const about = (category: Category, picture: string, difficulty: number, id: string): Question => ({
+    ...q(category),
+    id,
+    difficulty: difficulty as 1,
+    prompt: { text: id, media: { kind: "image", url: `/pictures/${picture}.jpg` } },
+  });
+  const pictureBank = (category: Category, pictures: number, perPicture: number) =>
+    Array.from({ length: pictures }, (_, p) =>
+      Array.from({ length: perPicture }, (_, v) => about(category, `${category}-${p}`, 1 + ((p + v) % 5), `${category}-${p}-${v}`)),
+    ).flat();
+  const picturesOn = (s: GameState) => s.board.map((c) => s.questions[c.questionId]!.prompt.media?.url).filter(Boolean);
+
+  it("never deals two questions about the same picture", () => {
+    const bank = [...pictureBank("Arte", 6, 3), ...CATEGORIES.slice(1).flatMap((c) => Array.from({ length: 6 }, () => q(c)))];
+    for (let seed = 0; seed < 30; seed++) {
+      const urls = picturesOn(game(["ana", "beto", "caro", "dani"], bank, seed));
+      expect(new Set(urls).size).toBe(urls.length);
+    }
+  });
+
+  it("a category needs as many different pictures as rows, not just questions", () => {
+    // 3 pictures × 4 questions = 12 questions, but only 3 can be on one board: too few for 4 rows.
+    const bank = [...pictureBank("Arte", 3, 4), ...CATEGORIES.slice(1).flatMap((c) => Array.from({ length: 6 }, () => q(c)))];
+    const g = game(["ana", "beto", "caro", "dani"], bank);
+    expect(g.board.some((c) => c.category === "Arte")).toBe(false);
+  });
+
+  it("a mixed board also keeps one question per picture", () => {
+    const bank = pictureBank("Arte", 4, 5);
+    const s = ok(reduce({ ...lobbyWith("ana", "beto"), rules: { ...DEFAULT_RULES, mixed: true } }, { type: "START", questions: bank, seed: 3 }));
+    const urls = picturesOn(s);
+    expect(urls.length).toBe(4);
+    expect(new Set(urls).size).toBe(4);
+  });
+
+  it("prefers a picture nobody has seen over another question about one already shown", () => {
+    const pool = [about("Arte", "seen", 3, "seen-a"), about("Arte", "seen", 3, "seen-b"), about("Arte", "fresh", 4, "fresh-a")];
+    const picked = ladder(pool, 1, new Set(["seen-a"]), () => 0.5, new Set(), new Set(["/pictures/seen.jpg"]));
+    expect(picked.map((x) => x.id)).toEqual(["fresh-a"]);
+  });
+
+  it("questions without a picture are never held back by the rule", () => {
+    const pool = Array.from({ length: 5 }, (_, i) => ({ ...q("general"), id: `plain-${i}`, difficulty: (i + 1) as 1 }));
+    expect(ladder(pool, 5, new Set(), createRng(2), new Set(["/pictures/x.jpg"]))).toHaveLength(5);
+  });
+});

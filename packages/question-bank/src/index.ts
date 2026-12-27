@@ -8,6 +8,7 @@
 import type { Question } from "@family-party/game-core";
 import type { PackInfo } from "@family-party/protocol";
 import clasico from "../packs/clasico.json";
+import imagenes from "../packs/imagenes.json";
 import type { Pick } from "@family-party/game-core";
 import { allPicks as allPicksOf, catalog as catalogOf, picksExist as picksExistIn, selectQuestions as select, type Pack, type Selection } from "./pack";
 
@@ -16,10 +17,11 @@ export * from "./sheet";
 
 /**
  * Built-in packs: public trivia only, since this repo is public.
+ * "Clásico" is text only and "Imágenes" is pictures only, so a room can drop either with one tap.
  * Personal packs (family questions, private events) will live in a private
  * S3 bucket instead, loaded by the Lambda at runtime. Never commit them here.
  */
-export const PACKS: Pack[] = [clasico as Pack];
+export const PACKS: Pack[] = [clasico as Pack, imagenes as Pack];
 
 /** The questions a room may deal from. Hidden questions are never included. */
 export function selectQuestions(selection: Selection = {}, packs: Pack[] = PACKS): Question[] {
