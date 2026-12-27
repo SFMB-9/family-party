@@ -1,0 +1,7189 @@
+{
+  "id": "imagenes",
+  "name": "Imágenes",
+  "description": "Preguntas con foto: arte, animales, banderas, personajes, lugares y platillos. Cada imagen tiene varias preguntas de distinto valor, así que cambia de partida en partida.",
+  "questions": [
+    {
+      "id": "arte-01-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Leonardo da Vinci",
+        "Miguel Ángel",
+        "Rafael",
+        "Tiziano"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-01.jpg"
+    },
+    {
+      "id": "arte-01-b",
+      "category": "Arte",
+      "text": "¿En qué museo está este cuadro?",
+      "options": [
+        "El Louvre",
+        "El Prado",
+        "La Galería Uffizi",
+        "El Rijksmuseum"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-01.jpg"
+    },
+    {
+      "id": "arte-01-c",
+      "category": "Arte",
+      "text": "¿Quién se cree que fue la modelo de este retrato?",
+      "options": [
+        "Lisa Gherardini",
+        "Isabel de Este",
+        "Beatriz de Este",
+        "Cecilia Gallerani"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-01.jpg"
+    },
+    {
+      "id": "arte-02-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Vincent van Gogh",
+        "Claude Monet",
+        "Paul Cézanne",
+        "Paul Gauguin"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-02.jpg"
+    },
+    {
+      "id": "arte-02-b",
+      "category": "Arte",
+      "text": "¿Cómo se llama este cuadro?",
+      "options": [
+        "La noche estrellada",
+        "Terraza de café por la noche",
+        "Los comedores de papas",
+        "Los girasoles"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-02.jpg"
+    },
+    {
+      "id": "arte-02-c",
+      "category": "Arte",
+      "text": "Van Gogh pintó esta vista desde su ventana. ¿Dónde estaba?",
+      "options": [
+        "En un hospital psiquiátrico en Saint-Rémy",
+        "En su casa amarilla de Arlés",
+        "En un hotel de París",
+        "En casa de su hermano Theo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-02.jpg"
+    },
+    {
+      "id": "arte-03-a",
+      "category": "Arte",
+      "text": "¿Cómo se llama este cuadro de Botticelli?",
+      "options": [
+        "El nacimiento de Venus",
+        "La primavera",
+        "El rapto de Europa",
+        "Las tres Gracias"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-03.jpg"
+    },
+    {
+      "id": "arte-03-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Sandro Botticelli",
+        "Leonardo da Vinci",
+        "Rafael",
+        "Tiziano"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-03.jpg"
+    },
+    {
+      "id": "arte-03-c",
+      "category": "Arte",
+      "text": "¿En qué museo está este cuadro?",
+      "options": [
+        "La Galería Uffizi",
+        "El Louvre",
+        "El Prado",
+        "La National Gallery"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-03.jpg"
+    },
+    {
+      "id": "arte-04-a",
+      "category": "Arte",
+      "text": "¿Qué escena pintó Leonardo en este mural?",
+      "options": [
+        "La última cena",
+        "Las bodas de Caná",
+        "La Anunciación",
+        "El sermón de la montaña"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-04.jpg"
+    },
+    {
+      "id": "arte-04-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este mural?",
+      "options": [
+        "Leonardo da Vinci",
+        "Miguel Ángel",
+        "Giotto",
+        "Caravaggio"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-04.jpg"
+    },
+    {
+      "id": "arte-04-c",
+      "category": "Arte",
+      "text": "¿En qué ciudad está este mural?",
+      "options": [
+        "Milán",
+        "Florencia",
+        "Roma",
+        "Venecia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-04.jpg"
+    },
+    {
+      "id": "arte-05-a",
+      "category": "Arte",
+      "text": "¿Cómo se conoce este cuadro de Vermeer?",
+      "options": [
+        "La joven de la perla",
+        "La encajera",
+        "La lechera",
+        "Mujer leyendo una carta"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-05.jpg"
+    },
+    {
+      "id": "arte-05-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Johannes Vermeer",
+        "Rembrandt",
+        "Frans Hals",
+        "Jan Steen"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-05.jpg"
+    },
+    {
+      "id": "arte-05-c",
+      "category": "Arte",
+      "text": "¿En qué ciudad vivió y pintó toda su vida el autor de este cuadro?",
+      "options": [
+        "Delft",
+        "Ámsterdam",
+        "Haarlem",
+        "Amberes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-05.jpg"
+    },
+    {
+      "id": "arte-06-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Diego Velázquez",
+        "Francisco de Goya",
+        "El Greco",
+        "Bartolomé Murillo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-06.jpg"
+    },
+    {
+      "id": "arte-06-b",
+      "category": "Arte",
+      "text": "¿Cómo se llama este cuadro?",
+      "options": [
+        "Las Meninas",
+        "La rendición de Breda",
+        "La familia de Carlos IV",
+        "Las hilanderas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-06.jpg"
+    },
+    {
+      "id": "arte-06-c",
+      "category": "Arte",
+      "text": "¿Quién es la niña del centro del cuadro?",
+      "options": [
+        "La infanta Margarita Teresa",
+        "La infanta Isabel Clara Eugenia",
+        "María Antonieta",
+        "Juana la Loca"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-06.jpg"
+    },
+    {
+      "id": "arte-07-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este fresco?",
+      "options": [
+        "Miguel Ángel",
+        "Leonardo da Vinci",
+        "Rafael",
+        "Donatello"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-07.jpg"
+    },
+    {
+      "id": "arte-07-b",
+      "category": "Arte",
+      "text": "¿En qué lugar está este fresco de Miguel Ángel?",
+      "options": [
+        "La Capilla Sixtina",
+        "La Basílica de San Pedro",
+        "La Galería Uffizi",
+        "El Museo del Louvre"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-07.jpg"
+    },
+    {
+      "id": "arte-07-c",
+      "category": "Arte",
+      "text": "¿Cómo se llama esta escena?",
+      "options": [
+        "La creación de Adán",
+        "El juicio final",
+        "La expulsión del paraíso",
+        "El diluvio universal"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-07.jpg"
+    },
+    {
+      "id": "arte-08-a",
+      "category": "Arte",
+      "text": "¿Quién pintó esta serie de nenúfares?",
+      "options": [
+        "Claude Monet",
+        "Pierre-Auguste Renoir",
+        "Édouard Manet",
+        "Edgar Degas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-08.jpg"
+    },
+    {
+      "id": "arte-08-b",
+      "category": "Arte",
+      "text": "¿A qué movimiento pertenece este cuadro?",
+      "options": [
+        "Impresionismo",
+        "Cubismo",
+        "Romanticismo",
+        "Barroco"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-08.jpg"
+    },
+    {
+      "id": "arte-08-c",
+      "category": "Arte",
+      "text": "¿Dónde estaba el estanque que pintó Monet?",
+      "options": [
+        "En el jardín de su casa en Giverny",
+        "En los jardines de Versalles",
+        "En las Tullerías de París",
+        "En el jardín de Luxemburgo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-08.jpg"
+    },
+    {
+      "id": "arte-09-a",
+      "category": "Arte",
+      "text": "¿De qué país es este grabado?",
+      "options": [
+        "Japón",
+        "China",
+        "Corea",
+        "Vietnam"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-09.jpg"
+    },
+    {
+      "id": "arte-09-b",
+      "category": "Arte",
+      "text": "¿Qué montaña se ve al fondo?",
+      "options": [
+        "El monte Fuji",
+        "El Everest",
+        "El Kilimanjaro",
+        "El monte Olimpo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-09.jpg"
+    },
+    {
+      "id": "arte-09-c",
+      "category": "Arte",
+      "text": "¿Quién hizo este grabado?",
+      "options": [
+        "Katsushika Hokusai",
+        "Utagawa Hiroshige",
+        "Kitagawa Utamaro",
+        "Sesshū Tōyō"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-09.jpg"
+    },
+    {
+      "id": "arte-09-d",
+      "category": "Arte",
+      "text": "¿Cómo se llama este estilo de grabado japonés?",
+      "options": [
+        "Ukiyo-e",
+        "Origami",
+        "Ikebana",
+        "Kabuki"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-09.jpg"
+    },
+    {
+      "id": "arte-10-a",
+      "category": "Arte",
+      "text": "¿Quién pintó esta obra, una de sus «pinturas negras»?",
+      "options": [
+        "Francisco de Goya",
+        "Diego Velázquez",
+        "El Greco",
+        "Caravaggio"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-10.jpg"
+    },
+    {
+      "id": "arte-10-b",
+      "category": "Arte",
+      "text": "¿Qué dios devora a su hijo en este cuadro?",
+      "options": [
+        "Saturno",
+        "Zeus",
+        "Hades",
+        "Marte"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-10.jpg"
+    },
+    {
+      "id": "arte-10-c",
+      "category": "Arte",
+      "text": "¿Dónde pintó Goya originalmente esta obra?",
+      "options": [
+        "En las paredes de su casa",
+        "En el Palacio Real",
+        "En el techo de una iglesia",
+        "En la Academia de San Fernando"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-10.jpg"
+    },
+    {
+      "id": "arte-11-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este tríptico?",
+      "options": [
+        "El Bosco",
+        "Pieter Brueghel el Viejo",
+        "Alberto Durero",
+        "Jan van Eyck"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-11.jpg"
+    },
+    {
+      "id": "arte-11-b",
+      "category": "Arte",
+      "text": "¿Cómo se llama este tríptico?",
+      "options": [
+        "El jardín de las delicias",
+        "El carro de heno",
+        "Las tentaciones de san Antonio",
+        "El juicio final"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-11.jpg"
+    },
+    {
+      "id": "arte-11-c",
+      "category": "Arte",
+      "text": "¿En qué museo está?",
+      "options": [
+        "El Prado",
+        "El Louvre",
+        "El Rijksmuseum",
+        "La National Gallery"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-11.jpg"
+    },
+    {
+      "id": "arte-12-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Frans Hals",
+        "Pedro Pablo Rubens"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-12.jpg"
+    },
+    {
+      "id": "arte-12-b",
+      "category": "Arte",
+      "text": "¿Cómo se conoce este cuadro?",
+      "options": [
+        "La ronda de noche",
+        "La lección de anatomía",
+        "Los síndicos",
+        "El regreso del hijo pródigo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-12.jpg"
+    },
+    {
+      "id": "arte-12-c",
+      "category": "Arte",
+      "text": "¿En qué museo está?",
+      "options": [
+        "El Rijksmuseum",
+        "El Louvre",
+        "El Hermitage",
+        "El Prado"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-12.jpg"
+    },
+    {
+      "id": "arte-13-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Claude Monet",
+        "Édouard Manet",
+        "Camille Pissarro",
+        "Paul Signac"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-13.jpg"
+    },
+    {
+      "id": "arte-13-b",
+      "category": "Arte",
+      "text": "Este cuadro de Monet le dio nombre a un movimiento. ¿A cuál?",
+      "options": [
+        "Impresionismo",
+        "Expresionismo",
+        "Fauvismo",
+        "Puntillismo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-13.jpg"
+    },
+    {
+      "id": "arte-13-c",
+      "category": "Arte",
+      "text": "¿Qué puerto aparece en este cuadro?",
+      "options": [
+        "Le Havre",
+        "Marsella",
+        "Venecia",
+        "Ámsterdam"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-13.jpg"
+    },
+    {
+      "id": "arte-14-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Francisco de Goya",
+        "Diego Velázquez",
+        "Eugène Delacroix",
+        "Bartolomé Murillo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-14.jpg"
+    },
+    {
+      "id": "arte-14-b",
+      "category": "Arte",
+      "text": "¿Qué retrata este cuadro de Goya?",
+      "options": [
+        "Los fusilamientos en Madrid en 1808",
+        "La batalla de Trafalgar",
+        "La toma de la Bastilla",
+        "La rendición de Granada"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-14.jpg"
+    },
+    {
+      "id": "arte-14-c",
+      "category": "Arte",
+      "text": "¿De qué ejército son los soldados que disparan?",
+      "options": [
+        "El francés",
+        "El inglés",
+        "El español",
+        "El portugués"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-14.jpg"
+    },
+    {
+      "id": "arte-15-a",
+      "category": "Arte",
+      "text": "¿A qué movimiento pertenece este cuadro de Caspar David Friedrich?",
+      "options": [
+        "Romanticismo",
+        "Barroco",
+        "Neoclasicismo",
+        "Realismo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-15.jpg"
+    },
+    {
+      "id": "arte-15-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Caspar David Friedrich",
+        "William Turner",
+        "John Constable",
+        "Francisco de Goya"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-15.jpg"
+    },
+    {
+      "id": "arte-16-a",
+      "category": "Arte",
+      "text": "¿Qué animal aparece a los pies de la pareja?",
+      "options": [
+        "Un perro",
+        "Un gato",
+        "Un conejo",
+        "Un mono"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-16.jpg"
+    },
+    {
+      "id": "arte-16-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este retrato en 1434?",
+      "options": [
+        "Jan van Eyck",
+        "El Bosco",
+        "Hans Holbein",
+        "Alberto Durero"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-16.jpg"
+    },
+    {
+      "id": "arte-17-a",
+      "category": "Arte",
+      "text": "¿Qué animal lleva con correa la mujer de la derecha?",
+      "options": [
+        "Un mono",
+        "Un perro",
+        "Un gato",
+        "Un loro"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-17.jpg"
+    },
+    {
+      "id": "arte-17-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Georges Seurat",
+        "Paul Signac",
+        "Claude Monet",
+        "Henri Rousseau"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-17.jpg"
+    },
+    {
+      "id": "arte-17-c",
+      "category": "Arte",
+      "text": "¿Con qué técnica pintó Seurat este cuadro?",
+      "options": [
+        "Puntillismo",
+        "Sfumato",
+        "Claroscuro",
+        "Fresco"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-17.jpg"
+    },
+    {
+      "id": "arte-18-a",
+      "category": "Arte",
+      "text": "¿De qué país es este paisaje?",
+      "options": [
+        "Inglaterra",
+        "Francia",
+        "Países Bajos",
+        "Alemania"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-18.jpg"
+    },
+    {
+      "id": "arte-18-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este paisaje inglés?",
+      "options": [
+        "John Constable",
+        "William Turner",
+        "Thomas Gainsborough",
+        "John Everett Millais"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-18.jpg"
+    },
+    {
+      "id": "arte-19-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Gustav Klimt",
+        "Egon Schiele",
+        "Alfons Mucha",
+        "Edvard Munch"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-19.jpg"
+    },
+    {
+      "id": "arte-19-b",
+      "category": "Arte",
+      "text": "¿Cómo se llama este cuadro?",
+      "options": [
+        "El beso",
+        "Los amantes",
+        "El abrazo",
+        "Judith"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-19.jpg"
+    },
+    {
+      "id": "arte-19-c",
+      "category": "Arte",
+      "text": "¿Qué material brillante usó Klimt en este cuadro?",
+      "options": [
+        "Pan de oro",
+        "Plata",
+        "Bronce",
+        "Cobre"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-19.jpg"
+    },
+    {
+      "id": "arte-20-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Caravaggio",
+        "Rembrandt",
+        "Tiziano",
+        "Velázquez"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-20.jpg"
+    },
+    {
+      "id": "arte-20-b",
+      "category": "Arte",
+      "text": "¿Cómo se llama su estilo de luces y sombras tan marcadas?",
+      "options": [
+        "Tenebrismo",
+        "Sfumato",
+        "Puntillismo",
+        "Impasto"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-20.jpg"
+    },
+    {
+      "id": "arte-21-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este fresco?",
+      "options": [
+        "Rafael",
+        "Miguel Ángel",
+        "Leonardo da Vinci",
+        "Sandro Botticelli"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-21.jpg"
+    },
+    {
+      "id": "arte-21-b",
+      "category": "Arte",
+      "text": "¿Cómo se llama este fresco?",
+      "options": [
+        "La escuela de Atenas",
+        "El Parnaso",
+        "La disputa del sacramento",
+        "El juicio de Paris"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-21.jpg"
+    },
+    {
+      "id": "arte-21-c",
+      "category": "Arte",
+      "text": "¿Qué filósofos están en el centro?",
+      "options": [
+        "Platón y Aristóteles",
+        "Sócrates y Platón",
+        "Pitágoras y Euclides",
+        "Aristóteles y Sócrates"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-21.jpg"
+    },
+    {
+      "id": "arte-22-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Pierre-Auguste Renoir",
+        "Claude Monet",
+        "Édouard Manet",
+        "Edgar Degas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-22.jpg"
+    },
+    {
+      "id": "arte-22-b",
+      "category": "Arte",
+      "text": "¿En qué barrio de París está el Moulin de la Galette?",
+      "options": [
+        "Montmartre",
+        "Montparnasse",
+        "Le Marais",
+        "Saint-Germain"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-22.jpg"
+    },
+    {
+      "id": "arte-23-a",
+      "category": "Arte",
+      "text": "¿Qué hacen estas mujeres?",
+      "options": [
+        "Recogen las espigas que quedaron tras la cosecha",
+        "Siembran trigo",
+        "Buscan monedas",
+        "Arrancan maleza"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-23.jpg"
+    },
+    {
+      "id": "arte-23-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Jean-François Millet",
+        "Gustave Courbet",
+        "Camille Corot",
+        "Honoré Daumier"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-23.jpg"
+    },
+    {
+      "id": "arte-24-a",
+      "category": "Arte",
+      "text": "¿Qué flores pintó aquí Van Gogh?",
+      "options": [
+        "Girasoles",
+        "Rosas",
+        "Tulipanes",
+        "Margaritas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-24.jpg"
+    },
+    {
+      "id": "arte-24-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Vincent van Gogh",
+        "Paul Gauguin",
+        "Claude Monet",
+        "Paul Cézanne"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-24.jpg"
+    },
+    {
+      "id": "arte-25-a",
+      "category": "Arte",
+      "text": "¿Qué lleva el remolcador hacia el desguace?",
+      "options": [
+        "Un viejo barco de guerra",
+        "Un barco pirata",
+        "Un barco pesquero",
+        "Un barco de pasajeros"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-25.jpg"
+    },
+    {
+      "id": "arte-25-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "J. M. W. Turner",
+        "John Constable",
+        "Caspar David Friedrich",
+        "Thomas Gainsborough"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-25.jpg"
+    },
+    {
+      "id": "arte-26-a",
+      "category": "Arte",
+      "text": "¿Qué estación del año muestra este cuadro?",
+      "options": [
+        "Invierno",
+        "Otoño",
+        "Primavera",
+        "Verano"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-26.jpg"
+    },
+    {
+      "id": "arte-26-b",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "Pieter Brueghel el Viejo",
+        "El Bosco",
+        "Jan van Eyck",
+        "Alberto Durero"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-26.jpg"
+    },
+    {
+      "id": "arte-26-c",
+      "category": "Arte",
+      "text": "¿Cómo se llama este cuadro?",
+      "options": [
+        "Cazadores en la nieve",
+        "La torre de Babel",
+        "El triunfo de la muerte",
+        "Banquete de bodas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-26.jpg"
+    },
+    {
+      "id": "arte-27-a",
+      "category": "Arte",
+      "text": "¿Qué practican estas jóvenes?",
+      "options": [
+        "Ballet",
+        "Flamenco",
+        "Vals",
+        "Tango"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-27.jpg"
+    },
+    {
+      "id": "arte-27-b",
+      "category": "Arte",
+      "text": "¿Quién pintó a estas bailarinas?",
+      "options": [
+        "Edgar Degas",
+        "Pierre-Auguste Renoir",
+        "Henri de Toulouse-Lautrec",
+        "Claude Monet"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-27.jpg"
+    },
+    {
+      "id": "arte-28-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este retrato de su madre?",
+      "options": [
+        "James McNeill Whistler",
+        "John Singer Sargent",
+        "Winslow Homer",
+        "Edward Hopper"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-28.jpg"
+    },
+    {
+      "id": "arte-29-a",
+      "category": "Arte",
+      "text": "¿Quién pintó este cuadro?",
+      "options": [
+        "El Greco",
+        "Diego Velázquez",
+        "Francisco de Zurbarán",
+        "José de Ribera"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-29.jpg"
+    },
+    {
+      "id": "arte-29-b",
+      "category": "Arte",
+      "text": "¿En qué ciudad española está este cuadro?",
+      "options": [
+        "Toledo",
+        "Madrid",
+        "Sevilla",
+        "Salamanca"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/arte-29.jpg"
+    },
+    {
+      "id": "animales-01-a",
+      "category": "Animales",
+      "text": "¿Cómo se llama este anfibio que solo vive en México?",
+      "options": [
+        "Ajolote",
+        "Salamandra tigre",
+        "Tritón",
+        "Rana arborícola"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-01.jpg"
+    },
+    {
+      "id": "animales-01-b",
+      "category": "Animales",
+      "text": "¿Qué tiene de especial este animal?",
+      "options": [
+        "Puede regenerar partes de su cuerpo",
+        "Cambia de color como el camaleón",
+        "Vive más de cien años",
+        "Es venenoso"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-01.jpg"
+    },
+    {
+      "id": "animales-01-c",
+      "category": "Animales",
+      "text": "¿Dónde vive en libertad, en la Ciudad de México?",
+      "options": [
+        "En los canales de Xochimilco",
+        "En el lago de Chapultepec",
+        "En el río Magdalena",
+        "En el lago de Texcoco"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-01.jpg"
+    },
+    {
+      "id": "animales-02-a",
+      "category": "Animales",
+      "text": "¿Qué animal es, el roedor más grande del mundo?",
+      "options": [
+        "Capibara",
+        "Castor",
+        "Marmota",
+        "Puercoespín"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-02.jpg"
+    },
+    {
+      "id": "animales-02-b",
+      "category": "Animales",
+      "text": "¿En qué continente vive?",
+      "options": [
+        "Sudamérica",
+        "África",
+        "Asia",
+        "Oceanía"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-02.jpg"
+    },
+    {
+      "id": "animales-02-c",
+      "category": "Animales",
+      "text": "¿Qué come principalmente?",
+      "options": [
+        "Hierba y plantas acuáticas",
+        "Peces",
+        "Insectos",
+        "Frutas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-02.jpg"
+    },
+    {
+      "id": "animales-03-a",
+      "category": "Animales",
+      "text": "¿Qué animal es?",
+      "options": [
+        "Dragón de Komodo",
+        "Iguana verde",
+        "Monstruo de Gila",
+        "Cocodrilo del Nilo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-03.jpg"
+    },
+    {
+      "id": "animales-03-b",
+      "category": "Animales",
+      "text": "¿En qué país vive?",
+      "options": [
+        "Indonesia",
+        "Australia",
+        "Filipinas",
+        "Tailandia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-03.jpg"
+    },
+    {
+      "id": "animales-03-c",
+      "category": "Animales",
+      "text": "¿Qué tiene su mordida?",
+      "options": [
+        "Veneno",
+        "Electricidad",
+        "Ácido",
+        "Tinta"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-03.jpg"
+    },
+    {
+      "id": "animales-04-a",
+      "category": "Animales",
+      "text": "¿Qué ave es, sagrada para mayas y aztecas?",
+      "options": [
+        "Quetzal",
+        "Guacamaya",
+        "Tucán",
+        "Colibrí"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-04.jpg"
+    },
+    {
+      "id": "animales-04-b",
+      "category": "Animales",
+      "text": "¿Qué país tiene esta ave en su bandera y en el nombre de su moneda?",
+      "options": [
+        "Guatemala",
+        "México",
+        "Costa Rica",
+        "Honduras"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-04.jpg"
+    },
+    {
+      "id": "animales-04-c",
+      "category": "Animales",
+      "text": "¿De qué son las plumas largas del penacho atribuido a Moctezuma?",
+      "options": [
+        "De quetzal",
+        "De águila",
+        "De guacamaya",
+        "De pavo real"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-04.jpg"
+    },
+    {
+      "id": "animales-05-a",
+      "category": "Animales",
+      "text": "Este mamífero pone huevos. ¿Cómo se llama?",
+      "options": [
+        "Ornitorrinco",
+        "Castor",
+        "Nutria",
+        "Topo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-05.jpg"
+    },
+    {
+      "id": "animales-05-b",
+      "category": "Animales",
+      "text": "¿En qué país vive?",
+      "options": [
+        "Australia",
+        "Nueva Zelanda",
+        "Brasil",
+        "Sudáfrica"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-05.jpg"
+    },
+    {
+      "id": "animales-05-c",
+      "category": "Animales",
+      "text": "¿Qué tiene el macho en las patas traseras?",
+      "options": [
+        "Un espolón venenoso",
+        "Membranas para planear",
+        "Garras retráctiles",
+        "Ventosas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-05.jpg"
+    },
+    {
+      "id": "animales-06-a",
+      "category": "Animales",
+      "text": "¿Qué animal es, pariente del caballo y del rinoceronte?",
+      "options": [
+        "Tapir",
+        "Oso hormiguero",
+        "Pecarí",
+        "Jabalí"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-06.jpg"
+    },
+    {
+      "id": "animales-06-b",
+      "category": "Animales",
+      "text": "¿En qué parte de México vive?",
+      "options": [
+        "En las selvas del sureste",
+        "En el desierto de Sonora",
+        "En la sierra de Baja California",
+        "No vive en México"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-06.jpg"
+    },
+    {
+      "id": "animales-07-a",
+      "category": "Animales",
+      "text": "Este okapi parece pariente de la cebra, pero ¿de qué animal lo es?",
+      "options": [
+        "Jirafa",
+        "Cebra",
+        "Caballo",
+        "Antílope"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-07.jpg"
+    },
+    {
+      "id": "animales-07-b",
+      "category": "Animales",
+      "text": "¿En qué país vive en libertad?",
+      "options": [
+        "República Democrática del Congo",
+        "Kenia",
+        "Sudáfrica",
+        "Madagascar"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-07.jpg"
+    },
+    {
+      "id": "animales-08-a",
+      "category": "Animales",
+      "text": "¿Qué animal es, el «unicornio del mar»?",
+      "options": [
+        "Narval",
+        "Beluga",
+        "Morsa",
+        "Delfín rosado"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-08.jpg"
+    },
+    {
+      "id": "animales-08-b",
+      "category": "Animales",
+      "text": "¿Qué es en realidad su «cuerno»?",
+      "options": [
+        "Un diente",
+        "Un hueso del cráneo",
+        "Pelo endurecido",
+        "Una aleta"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-08.jpg"
+    },
+    {
+      "id": "animales-09-a",
+      "category": "Animales",
+      "text": "¿Qué animal es, el único mamífero cubierto de escamas?",
+      "options": [
+        "Pangolín",
+        "Armadillo",
+        "Oso hormiguero",
+        "Equidna"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-09.jpg"
+    },
+    {
+      "id": "animales-09-b",
+      "category": "Animales",
+      "text": "¿Qué hace para defenderse?",
+      "options": [
+        "Se enrolla como una bola",
+        "Lanza espinas",
+        "Suelta un olor fuerte",
+        "Se hace el muerto"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-09.jpg"
+    },
+    {
+      "id": "animales-09-c",
+      "category": "Animales",
+      "text": "¿Por qué es uno de los mamíferos más traficados del mundo?",
+      "options": [
+        "Por sus escamas",
+        "Por sus colmillos",
+        "Por su piel",
+        "Por sus garras"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-09.jpg"
+    },
+    {
+      "id": "animales-10-a",
+      "category": "Animales",
+      "text": "¿Qué mariposa es?",
+      "options": [
+        "Monarca",
+        "Morfo azul",
+        "Cebra",
+        "Cometa"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-10.jpg"
+    },
+    {
+      "id": "animales-10-b",
+      "category": "Animales",
+      "text": "Esta mariposa pasa el invierno en bosques de México. ¿En qué estados?",
+      "options": [
+        "Michoacán y Estado de México",
+        "Chiapas y Oaxaca",
+        "Jalisco y Nayarit",
+        "Sonora y Chihuahua"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-10.jpg"
+    },
+    {
+      "id": "animales-10-c",
+      "category": "Animales",
+      "text": "¿De dónde llega cada otoño?",
+      "options": [
+        "De Canadá y Estados Unidos",
+        "De Sudamérica",
+        "Del Caribe",
+        "De Europa"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-10.jpg"
+    },
+    {
+      "id": "animales-11-a",
+      "category": "Animales",
+      "text": "¿En qué país vive este marsupial, el quokka?",
+      "options": [
+        "Australia",
+        "Nueva Zelanda",
+        "Madagascar",
+        "Indonesia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-11.jpg"
+    },
+    {
+      "id": "animales-11-b",
+      "category": "Animales",
+      "text": "¿Por qué le dicen «el animal más feliz del mundo»?",
+      "options": [
+        "Porque parece que sonríe",
+        "Porque canta al amanecer",
+        "Porque juega con los turistas",
+        "Porque mueve la cola"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-11.jpg"
+    },
+    {
+      "id": "animales-11-c",
+      "category": "Animales",
+      "text": "¿En qué isla es famoso?",
+      "options": [
+        "Rottnest",
+        "Tasmania",
+        "Isla Canguro",
+        "Fraser"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-11.jpg"
+    },
+    {
+      "id": "animales-12-a",
+      "category": "Animales",
+      "text": "¿En qué continente vive esta ave?",
+      "options": [
+        "África",
+        "Asia",
+        "Sudamérica",
+        "Oceanía"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-12.jpg"
+    },
+    {
+      "id": "animales-12-b",
+      "category": "Animales",
+      "text": "¿Qué ave es?",
+      "options": [
+        "Picozapato",
+        "Marabú",
+        "Pelícano",
+        "Garza goliat"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-12.jpg"
+    },
+    {
+      "id": "animales-13-a",
+      "category": "Animales",
+      "text": "¿Qué animal es?",
+      "options": [
+        "Mono narigudo",
+        "Orangután",
+        "Babuino",
+        "Mandril"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-13.jpg"
+    },
+    {
+      "id": "animales-13-b",
+      "category": "Animales",
+      "text": "¿En qué isla vive este mono narigudo?",
+      "options": [
+        "Borneo",
+        "Madagascar",
+        "Java",
+        "Sri Lanka"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-13.jpg"
+    },
+    {
+      "id": "animales-14-a",
+      "category": "Animales",
+      "text": "¿En qué país vive, además de Nueva Guinea?",
+      "options": [
+        "Australia",
+        "Sudáfrica",
+        "Brasil",
+        "India"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-14.jpg"
+    },
+    {
+      "id": "animales-14-b",
+      "category": "Animales",
+      "text": "¿Qué ave es, considerada de las más peligrosas del mundo?",
+      "options": [
+        "Casuario",
+        "Emú",
+        "Avestruz",
+        "Ñandú"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-14.jpg"
+    },
+    {
+      "id": "animales-15-a",
+      "category": "Animales",
+      "text": "¿En qué país vive este tarsero?",
+      "options": [
+        "Filipinas",
+        "Brasil",
+        "Madagascar",
+        "México"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-15.jpg"
+    },
+    {
+      "id": "animales-15-b",
+      "category": "Animales",
+      "text": "¿Qué animal es, con ojos más grandes que su cerebro?",
+      "options": [
+        "Tarsero",
+        "Lémur",
+        "Loris perezoso",
+        "Gálago"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-15.jpg"
+    },
+    {
+      "id": "animales-16-a",
+      "category": "Animales",
+      "text": "¿En qué isla vive este animal?",
+      "options": [
+        "Madagascar",
+        "Borneo",
+        "Cuba",
+        "Sri Lanka"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-16.jpg"
+    },
+    {
+      "id": "animales-16-b",
+      "category": "Animales",
+      "text": "¿Qué animal es, el mayor depredador de Madagascar?",
+      "options": [
+        "Fosa",
+        "Ocelote",
+        "Civeta",
+        "Mangosta"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-16.jpg"
+    },
+    {
+      "id": "animales-17-a",
+      "category": "Animales",
+      "text": "¿Dónde vive este antílope?",
+      "options": [
+        "En las estepas de Asia Central",
+        "En la sabana africana",
+        "En los Andes",
+        "En el desierto de Sonora"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-17.jpg"
+    },
+    {
+      "id": "animales-17-b",
+      "category": "Animales",
+      "text": "¿Qué animal es, famoso por su nariz enorme?",
+      "options": [
+        "Antílope saiga",
+        "Ñu",
+        "Gacela de Thomson",
+        "Íbice"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-17.jpg"
+    },
+    {
+      "id": "animales-18-a",
+      "category": "Animales",
+      "text": "¿Qué ave es?",
+      "options": [
+        "Kiwi",
+        "Kakapo",
+        "Dodo",
+        "Pingüino"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-18.jpg"
+    },
+    {
+      "id": "animales-18-b",
+      "category": "Animales",
+      "text": "¿De qué país es símbolo esta ave?",
+      "options": [
+        "Nueva Zelanda",
+        "Australia",
+        "Chile",
+        "Sudáfrica"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-18.jpg"
+    },
+    {
+      "id": "animales-18-c",
+      "category": "Animales",
+      "text": "¿Qué tiene de raro esta ave?",
+      "options": [
+        "Tiene las fosas nasales en la punta del pico",
+        "Pone huevos azules",
+        "Duerme de cabeza",
+        "Nada bajo el agua"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-18.jpg"
+    },
+    {
+      "id": "animales-19-a",
+      "category": "Animales",
+      "text": "¿Qué animal es?",
+      "options": [
+        "León",
+        "Tigre",
+        "Jaguar",
+        "Puma"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-19.jpg"
+    },
+    {
+      "id": "animales-19-b",
+      "category": "Animales",
+      "text": "¿Cómo se le llama a un grupo de leones?",
+      "options": [
+        "Manada",
+        "Cardumen",
+        "Piara",
+        "Parvada"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-19.jpg"
+    },
+    {
+      "id": "animales-20-a",
+      "category": "Animales",
+      "text": "¿Qué come casi exclusivamente este animal?",
+      "options": [
+        "Bambú",
+        "Hojas de eucalipto",
+        "Pescado",
+        "Frutas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-20.jpg"
+    },
+    {
+      "id": "animales-20-b",
+      "category": "Animales",
+      "text": "¿En qué país vive en libertad?",
+      "options": [
+        "China",
+        "Japón",
+        "India",
+        "Nepal"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-20.jpg"
+    },
+    {
+      "id": "animales-21-a",
+      "category": "Animales",
+      "text": "¿Dónde vive este oso?",
+      "options": [
+        "En el Ártico",
+        "En la Antártida",
+        "En los Alpes",
+        "En la Patagonia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-21.jpg"
+    },
+    {
+      "id": "animales-21-b",
+      "category": "Animales",
+      "text": "¿De qué color es su piel, debajo del pelo?",
+      "options": [
+        "Negra",
+        "Blanca",
+        "Rosada",
+        "Gris"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-21.jpg"
+    },
+    {
+      "id": "animales-22-a",
+      "category": "Animales",
+      "text": "¿Qué animal es?",
+      "options": [
+        "Mandril",
+        "Babuino",
+        "Gorila",
+        "Orangután"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-22.jpg"
+    },
+    {
+      "id": "animales-22-b",
+      "category": "Animales",
+      "text": "¿En qué continente vive?",
+      "options": [
+        "África",
+        "Asia",
+        "Sudamérica",
+        "Oceanía"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-22.jpg"
+    },
+    {
+      "id": "animales-23-a",
+      "category": "Animales",
+      "text": "¿Qué animal es, el mamífero marino más amenazado del mundo?",
+      "options": [
+        "Vaquita marina",
+        "Delfín rosado",
+        "Manatí",
+        "Marsopa común"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-23.jpg"
+    },
+    {
+      "id": "animales-23-b",
+      "category": "Animales",
+      "text": "¿Dónde vive?",
+      "options": [
+        "En el norte del golfo de California",
+        "En el Caribe mexicano",
+        "En el golfo de México",
+        "En la costa de Oaxaca"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-23.jpg"
+    },
+    {
+      "id": "animales-24-a",
+      "category": "Animales",
+      "text": "¿Qué aves son?",
+      "options": [
+        "Flamencos",
+        "Garzas",
+        "Pelícanos",
+        "Cigüeñas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-24.jpg"
+    },
+    {
+      "id": "animales-24-b",
+      "category": "Animales",
+      "text": "¿Por qué son rosados?",
+      "options": [
+        "Por lo que comen",
+        "Por el sol",
+        "Por el color de su sangre",
+        "Por el agua salada"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-24.jpg"
+    },
+    {
+      "id": "animales-25-a",
+      "category": "Animales",
+      "text": "¿Qué animal es, el más grande que ha existido?",
+      "options": [
+        "Ballena azul",
+        "Cachalote",
+        "Tiburón ballena",
+        "Orca"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-25.jpg"
+    },
+    {
+      "id": "animales-25-b",
+      "category": "Animales",
+      "text": "¿Qué come principalmente?",
+      "options": [
+        "Kril",
+        "Focas",
+        "Calamares gigantes",
+        "Atunes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-25.jpg"
+    },
+    {
+      "id": "animales-26-a",
+      "category": "Animales",
+      "text": "¿Qué animal es?",
+      "options": [
+        "Rana de ojos rojos",
+        "Rana dardo venenosa",
+        "Sapo de caña",
+        "Ajolote"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-26.jpg"
+    },
+    {
+      "id": "animales-26-b",
+      "category": "Animales",
+      "text": "¿Dónde vive?",
+      "options": [
+        "En selvas tropicales",
+        "En desiertos",
+        "En la tundra",
+        "En el mar"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-26.jpg"
+    },
+    {
+      "id": "animales-27-a",
+      "category": "Animales",
+      "text": "¿Qué felino es?",
+      "options": [
+        "Jaguar",
+        "Leopardo",
+        "Guepardo",
+        "Ocelote"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-27.jpg"
+    },
+    {
+      "id": "animales-27-b",
+      "category": "Animales",
+      "text": "¿Qué tiene de especial su mordida?",
+      "options": [
+        "Es de las más fuertes de todos los felinos",
+        "Es venenosa",
+        "No tiene colmillos",
+        "Solo muerde de noche"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-27.jpg"
+    },
+    {
+      "id": "animales-28-a",
+      "category": "Animales",
+      "text": "¿Para qué usa este animal su dedo medio tan largo?",
+      "options": [
+        "Para sacar larvas de los troncos",
+        "Para trepar",
+        "Para peinarse",
+        "Para pelear"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-28.jpg"
+    },
+    {
+      "id": "animales-28-b",
+      "category": "Animales",
+      "text": "¿Qué animal es?",
+      "options": [
+        "Aye-aye",
+        "Tarsero",
+        "Loris",
+        "Lémur de cola anillada"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-28.jpg"
+    },
+    {
+      "id": "animales-29-a",
+      "category": "Animales",
+      "text": "¿Qué animal es?",
+      "options": [
+        "Perezoso",
+        "Koala",
+        "Oso hormiguero",
+        "Mono aullador"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-29.jpg"
+    },
+    {
+      "id": "animales-29-b",
+      "category": "Animales",
+      "text": "¿Cada cuánto baja del árbol para ir al baño?",
+      "options": [
+        "Una vez por semana",
+        "Cada hora",
+        "Nunca",
+        "Una vez al año"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-29.jpg"
+    },
+    {
+      "id": "animales-30-a",
+      "category": "Animales",
+      "text": "¿Qué ave es, un loro que no puede volar?",
+      "options": [
+        "Kakapo",
+        "Kiwi",
+        "Kea",
+        "Cacatúa"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-30.jpg"
+    },
+    {
+      "id": "animales-30-b",
+      "category": "Animales",
+      "text": "¿Cuándo está activo este loro?",
+      "options": [
+        "De noche",
+        "Al amanecer",
+        "Al mediodía",
+        "Solo en invierno"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/animales-30.jpg"
+    },
+    {
+      "id": "banderas-01-a",
+      "category": "Banderas",
+      "text": "¿Qué animal está en el escudo de esta bandera?",
+      "options": [
+        "Un águila",
+        "Un jaguar",
+        "Un quetzal",
+        "Un coyote"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-01.png"
+    },
+    {
+      "id": "banderas-01-b",
+      "category": "Banderas",
+      "text": "¿Qué devora el águila del escudo?",
+      "options": [
+        "Una serpiente",
+        "Un conejo",
+        "Un pez",
+        "Un tlacuache"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-01.png"
+    },
+    {
+      "id": "banderas-01-c",
+      "category": "Banderas",
+      "text": "¿En qué año se adoptó el diseño actual de esta bandera?",
+      "options": [
+        "1968",
+        "1821",
+        "1917",
+        "1934"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-01.png"
+    },
+    {
+      "id": "banderas-02-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Japón",
+        "Corea del Sur",
+        "China",
+        "Bangladés"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-02.png"
+    },
+    {
+      "id": "banderas-02-b",
+      "category": "Banderas",
+      "text": "¿Cómo se le llama a esta bandera en japonés?",
+      "options": [
+        "Hinomaru",
+        "Sakura",
+        "Bushidō",
+        "Tsunami"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-02.png"
+    },
+    {
+      "id": "banderas-03-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Brasil",
+        "Portugal",
+        "Colombia",
+        "Jamaica"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-03.png"
+    },
+    {
+      "id": "banderas-03-b",
+      "category": "Banderas",
+      "text": "¿Qué lema aparece en esta bandera?",
+      "options": [
+        "Orden y progreso",
+        "Libertad y orden",
+        "Dios, patria y libertad",
+        "Unión y fuerza"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-03.png"
+    },
+    {
+      "id": "banderas-03-c",
+      "category": "Banderas",
+      "text": "¿Qué representan sus estrellas?",
+      "options": [
+        "Los estados y el Distrito Federal",
+        "Las victorias militares",
+        "Los ríos del país",
+        "Los presidentes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-03.png"
+    },
+    {
+      "id": "banderas-04-a",
+      "category": "Banderas",
+      "text": "¿Qué hoja aparece en esta bandera?",
+      "options": [
+        "De arce",
+        "De roble",
+        "De olivo",
+        "De laurel"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-04.png"
+    },
+    {
+      "id": "banderas-04-b",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Canadá",
+        "Perú",
+        "Austria",
+        "Líbano"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-04.png"
+    },
+    {
+      "id": "banderas-05-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Argentina",
+        "Uruguay",
+        "Guatemala",
+        "Honduras"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-05.png"
+    },
+    {
+      "id": "banderas-05-b",
+      "category": "Banderas",
+      "text": "¿Cómo se llama el sol del centro?",
+      "options": [
+        "Sol de Mayo",
+        "Sol Inca",
+        "Sol de Oro",
+        "Sol Patrio"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-05.png"
+    },
+    {
+      "id": "banderas-06-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Corea del Sur",
+        "Japón",
+        "Taiwán",
+        "Vietnam"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-06.png"
+    },
+    {
+      "id": "banderas-06-b",
+      "category": "Banderas",
+      "text": "¿Qué es el círculo rojo y azul del centro?",
+      "options": [
+        "Un símbolo del yin y el yang",
+        "Un sol naciente",
+        "Una flor de loto",
+        "Un escudo de armas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-06.png"
+    },
+    {
+      "id": "banderas-07-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Suiza",
+        "Dinamarca",
+        "Austria",
+        "Noruega"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-07.png"
+    },
+    {
+      "id": "banderas-07-b",
+      "category": "Banderas",
+      "text": "Es una de las dos banderas nacionales cuadradas. ¿De quién es la otra?",
+      "options": [
+        "El Vaticano",
+        "Mónaco",
+        "Nepal",
+        "Dinamarca"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-07.png"
+    },
+    {
+      "id": "banderas-08-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Italia",
+        "Irlanda",
+        "México",
+        "Hungría"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-08.png"
+    },
+    {
+      "id": "banderas-08-b",
+      "category": "Banderas",
+      "text": "¿Qué país tiene estos mismos colores, en el mismo orden, con un escudo al centro?",
+      "options": [
+        "México",
+        "Irlanda",
+        "Hungría",
+        "Costa de Marfil"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-08.png"
+    },
+    {
+      "id": "banderas-09-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Jamaica",
+        "Tanzania",
+        "Zimbabue",
+        "Trinidad y Tobago"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-09.png"
+    },
+    {
+      "id": "banderas-10-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Sudáfrica",
+        "Kenia",
+        "Namibia",
+        "Zambia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-10.png"
+    },
+    {
+      "id": "banderas-10-b",
+      "category": "Banderas",
+      "text": "¿Cuántos colores tiene esta bandera?",
+      "options": [
+        "Seis",
+        "Cuatro",
+        "Cinco",
+        "Siete"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-10.png"
+    },
+    {
+      "id": "banderas-11-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Turquía",
+        "Túnez",
+        "Pakistán",
+        "Argelia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-11.png"
+    },
+    {
+      "id": "banderas-12-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Grecia",
+        "Uruguay",
+        "Finlandia",
+        "Israel"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-12.png"
+    },
+    {
+      "id": "banderas-12-b",
+      "category": "Banderas",
+      "text": "Según la tradición, ¿qué representan sus nueve franjas?",
+      "options": [
+        "Las sílabas de «Libertad o muerte» en griego",
+        "Las nueve musas",
+        "Las islas principales",
+        "Los primeros nueve reyes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-12.png"
+    },
+    {
+      "id": "banderas-13-a",
+      "category": "Banderas",
+      "text": "¿De dónde es esta bandera?",
+      "options": [
+        "Chile",
+        "Texas",
+        "Cuba",
+        "Puerto Rico"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-13.png"
+    },
+    {
+      "id": "banderas-14-a",
+      "category": "Banderas",
+      "text": "Es la única bandera nacional que no es rectangular. ¿De qué país es?",
+      "options": [
+        "Nepal",
+        "Bután",
+        "Bangladés",
+        "Sri Lanka"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-14.png"
+    },
+    {
+      "id": "banderas-15-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Rumania",
+        "Chad",
+        "Andorra",
+        "Moldavia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-15.png"
+    },
+    {
+      "id": "banderas-16-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Bután",
+        "Nepal",
+        "Laos",
+        "Birmania"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-16.png"
+    },
+    {
+      "id": "banderas-16-b",
+      "category": "Banderas",
+      "text": "¿Qué animal aparece en esta bandera?",
+      "options": [
+        "Un dragón",
+        "Un tigre",
+        "Un león",
+        "Una serpiente"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-16.png"
+    },
+    {
+      "id": "banderas-17-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Mongolia",
+        "Kazajistán",
+        "Kirguistán",
+        "Tayikistán"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-17.png"
+    },
+    {
+      "id": "banderas-18-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Kirguistán",
+        "Mongolia",
+        "Uzbekistán",
+        "Turkmenistán"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-18.png"
+    },
+    {
+      "id": "banderas-19-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Alemania",
+        "Bélgica",
+        "Uganda",
+        "Angola"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-19.png"
+    },
+    {
+      "id": "banderas-20-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "España",
+        "Portugal",
+        "Colombia",
+        "Bolivia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-20.png"
+    },
+    {
+      "id": "banderas-20-b",
+      "category": "Banderas",
+      "text": "¿Qué aparece a los lados del escudo?",
+      "options": [
+        "Las columnas de Hércules",
+        "Dos leones",
+        "Dos águilas",
+        "Dos castillos"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-20.png"
+    },
+    {
+      "id": "banderas-21-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Reino Unido",
+        "Australia",
+        "Nueva Zelanda",
+        "Estados Unidos"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-21.png"
+    },
+    {
+      "id": "banderas-21-b",
+      "category": "Banderas",
+      "text": "¿Cómo se le llama a esta bandera?",
+      "options": [
+        "Union Jack",
+        "Stars and Stripes",
+        "Saint George",
+        "Old Glory"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-21.png"
+    },
+    {
+      "id": "banderas-21-c",
+      "category": "Banderas",
+      "text": "¿Cuántas cruces se combinan en ella?",
+      "options": [
+        "Tres",
+        "Dos",
+        "Cuatro",
+        "Cinco"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-21.png"
+    },
+    {
+      "id": "banderas-22-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "India",
+        "Níger",
+        "Irlanda",
+        "Costa de Marfil"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-22.png"
+    },
+    {
+      "id": "banderas-22-b",
+      "category": "Banderas",
+      "text": "¿Qué es la rueda azul del centro?",
+      "options": [
+        "La rueda de Ashoka",
+        "Un sol",
+        "Una flor de loto",
+        "Un timón"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-22.png"
+    },
+    {
+      "id": "banderas-23-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Cuba",
+        "Puerto Rico",
+        "Chile",
+        "Panamá"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-23.png"
+    },
+    {
+      "id": "banderas-24-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Colombia",
+        "Ecuador",
+        "Venezuela",
+        "Rumania"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-24.png"
+    },
+    {
+      "id": "banderas-24-b",
+      "category": "Banderas",
+      "text": "¿Qué dos países tienen banderas muy parecidas a esta?",
+      "options": [
+        "Ecuador y Venezuela",
+        "Perú y Bolivia",
+        "Chile y Argentina",
+        "Panamá y Costa Rica"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-24.png"
+    },
+    {
+      "id": "banderas-25-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Perú",
+        "Canadá",
+        "Austria",
+        "Líbano"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-25.png"
+    },
+    {
+      "id": "banderas-26-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Belice",
+        "Honduras",
+        "Guatemala",
+        "Nicaragua"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-26.png"
+    },
+    {
+      "id": "banderas-26-b",
+      "category": "Banderas",
+      "text": "¿Qué tiene su escudo que casi ninguna otra bandera nacional tiene?",
+      "options": [
+        "Dos personas",
+        "Un barco",
+        "Un árbol",
+        "Un sol"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-26.png"
+    },
+    {
+      "id": "banderas-27-a",
+      "category": "Banderas",
+      "text": "¿Qué aparece en esta bandera?",
+      "options": [
+        "El mapa del país",
+        "Una hoja",
+        "Una isla volcánica",
+        "Un mapa del mundo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-27.png"
+    },
+    {
+      "id": "banderas-27-b",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Chipre",
+        "Kosovo",
+        "Malta",
+        "Grecia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-27.png"
+    },
+    {
+      "id": "banderas-28-a",
+      "category": "Banderas",
+      "text": "¿Qué arma aparece en esta bandera?",
+      "options": [
+        "Un fusil AK-47",
+        "Una espada",
+        "Una lanza",
+        "Un arco"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-28.png"
+    },
+    {
+      "id": "banderas-28-b",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Mozambique",
+        "Angola",
+        "Zimbabue",
+        "Namibia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-28.png"
+    },
+    {
+      "id": "banderas-29-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Brunéi",
+        "Malasia",
+        "Indonesia",
+        "Tailandia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-29.png"
+    },
+    {
+      "id": "banderas-30-a",
+      "category": "Banderas",
+      "text": "¿De qué país es esta bandera?",
+      "options": [
+        "Paraguay",
+        "Países Bajos",
+        "Luxemburgo",
+        "Croacia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-30.png"
+    },
+    {
+      "id": "banderas-30-b",
+      "category": "Banderas",
+      "text": "¿Qué tiene de especial esta bandera?",
+      "options": [
+        "Un escudo distinto en cada cara",
+        "Es cuadrada",
+        "Es la más antigua del mundo",
+        "Cambia de colores en guerra"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/banderas-30.png"
+    },
+    {
+      "id": "personajes-01-a",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Nikola Tesla",
+        "Sigmund Freud"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-01.jpg"
+    },
+    {
+      "id": "personajes-01-b",
+      "category": "Personajes",
+      "text": "¿Por qué ganó el premio Nobel este científico?",
+      "options": [
+        "Por explicar el efecto fotoeléctrico",
+        "Por la teoría de la relatividad",
+        "Por descubrir el electrón",
+        "Por la bomba atómica"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-01.jpg"
+    },
+    {
+      "id": "personajes-02-a",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Mahatma Gandhi",
+        "Nelson Mandela",
+        "Jawaharlal Nehru",
+        "El dalái lama"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-02.jpg"
+    },
+    {
+      "id": "personajes-02-b",
+      "category": "Personajes",
+      "text": "¿Qué marcha de 1930 encabezó este líder?",
+      "options": [
+        "La marcha de la sal",
+        "La marcha del té",
+        "La marcha sobre Delhi",
+        "La marcha del algodón"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-02.jpg"
+    },
+    {
+      "id": "personajes-03-a",
+      "category": "Personajes",
+      "text": "¿Qué emperador francés retrató aquí Jacques-Louis David?",
+      "options": [
+        "Napoleón Bonaparte",
+        "Luis XIV",
+        "Carlomagno",
+        "Napoleón III"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-03.jpg"
+    },
+    {
+      "id": "personajes-03-b",
+      "category": "Personajes",
+      "text": "¿En qué isla murió este emperador?",
+      "options": [
+        "Santa Elena",
+        "Elba",
+        "Córcega",
+        "Malta"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-03.jpg"
+    },
+    {
+      "id": "personajes-04-a",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Benito Juárez",
+        "Porfirio Díaz",
+        "Lázaro Cárdenas",
+        "Venustiano Carranza"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-04.jpg"
+    },
+    {
+      "id": "personajes-04-b",
+      "category": "Personajes",
+      "text": "¿Qué frase célebre es de este personaje?",
+      "options": [
+        "«El respeto al derecho ajeno es la paz»",
+        "«Sufragio efectivo, no reelección»",
+        "«La tierra es de quien la trabaja»",
+        "«Patria o muerte»"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-04.jpg"
+    },
+    {
+      "id": "personajes-04-c",
+      "category": "Personajes",
+      "text": "¿En qué estado nació?",
+      "options": [
+        "Oaxaca",
+        "Puebla",
+        "Veracruz",
+        "Guerrero"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-04.jpg"
+    },
+    {
+      "id": "personajes-05-a",
+      "category": "Personajes",
+      "text": "¿Quién es esta poeta de la Nueva España?",
+      "options": [
+        "Sor Juana Inés de la Cruz",
+        "Josefa Ortiz de Domínguez",
+        "Leona Vicario",
+        "Santa Teresa de Ávila"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-05.jpg"
+    },
+    {
+      "id": "personajes-05-b",
+      "category": "Personajes",
+      "text": "¿En qué billete mexicano apareció?",
+      "options": [
+        "El de 200 pesos",
+        "El de 20 pesos",
+        "El de 500 pesos",
+        "El de 1000 pesos"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-05.jpg"
+    },
+    {
+      "id": "personajes-06-a",
+      "category": "Personajes",
+      "text": "¿Qué reina de Egipto representa este busto?",
+      "options": [
+        "Cleopatra",
+        "Nefertiti",
+        "Hatshepsut",
+        "Nefertari"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-06.jpg"
+    },
+    {
+      "id": "personajes-06-b",
+      "category": "Personajes",
+      "text": "¿Con qué romano tuvo a su hijo Cesarión?",
+      "options": [
+        "Julio César",
+        "Marco Antonio",
+        "Pompeyo",
+        "Augusto"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-06.jpg"
+    },
+    {
+      "id": "personajes-07-a",
+      "category": "Personajes",
+      "text": "¿Quién es este revolucionario?",
+      "options": [
+        "Francisco Villa",
+        "Emiliano Zapata",
+        "Venustiano Carranza",
+        "Álvaro Obregón"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-07.jpg"
+    },
+    {
+      "id": "personajes-07-b",
+      "category": "Personajes",
+      "text": "¿Qué pueblo de Estados Unidos atacó en 1916?",
+      "options": [
+        "Columbus",
+        "El Paso",
+        "San Antonio",
+        "Tucson"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-07.jpg"
+    },
+    {
+      "id": "personajes-07-c",
+      "category": "Personajes",
+      "text": "¿Cuál era el nombre real de este revolucionario?",
+      "options": [
+        "José Doroteo Arango",
+        "Francisco Arango Pérez",
+        "José Villa Gómez",
+        "Doroteo Villa Aguirre"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-07.jpg"
+    },
+    {
+      "id": "personajes-08-a",
+      "category": "Personajes",
+      "text": "¿Quién es este escritor?",
+      "options": [
+        "William Shakespeare",
+        "Miguel de Cervantes",
+        "Charles Dickens",
+        "Lope de Vega"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-08.jpg"
+    },
+    {
+      "id": "personajes-08-b",
+      "category": "Personajes",
+      "text": "¿Qué obra escribió este autor?",
+      "options": [
+        "Hamlet",
+        "Don Quijote",
+        "Fausto",
+        "La Divina Comedia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-08.jpg"
+    },
+    {
+      "id": "personajes-09-a",
+      "category": "Personajes",
+      "text": "¿Quién es este revolucionario?",
+      "options": [
+        "Emiliano Zapata",
+        "Francisco Villa",
+        "Francisco I. Madero",
+        "Álvaro Obregón"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-09.jpg"
+    },
+    {
+      "id": "personajes-09-b",
+      "category": "Personajes",
+      "text": "¿Cuál fue el lema de este revolucionario?",
+      "options": [
+        "«Tierra y libertad»",
+        "«Sufragio efectivo, no reelección»",
+        "«Patria y libertad»",
+        "«Orden y progreso»"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-09.jpg"
+    },
+    {
+      "id": "personajes-09-c",
+      "category": "Personajes",
+      "text": "¿En qué estado nació?",
+      "options": [
+        "Morelos",
+        "Chihuahua",
+        "Durango",
+        "Puebla"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-09.jpg"
+    },
+    {
+      "id": "personajes-10-a",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Charles Darwin",
+        "Isaac Newton",
+        "Sigmund Freud",
+        "Louis Pasteur"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-10.jpg"
+    },
+    {
+      "id": "personajes-10-b",
+      "category": "Personajes",
+      "text": "¿Qué teoría propuso este científico?",
+      "options": [
+        "La evolución por selección natural",
+        "La relatividad",
+        "La gravitación universal",
+        "La teoría atómica"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-10.jpg"
+    },
+    {
+      "id": "personajes-10-c",
+      "category": "Personajes",
+      "text": "¿Cómo se llamaba el barco en el que dio la vuelta al mundo?",
+      "options": [
+        "El Beagle",
+        "El Endeavour",
+        "La Victoria",
+        "El Bounty"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-10.jpg"
+    },
+    {
+      "id": "personajes-11-a",
+      "category": "Personajes",
+      "text": "¿Quién es, la primera persona en ganar dos premios Nobel?",
+      "options": [
+        "Marie Curie",
+        "Rosalind Franklin",
+        "Ada Lovelace",
+        "Lise Meitner"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-11.jpg"
+    },
+    {
+      "id": "personajes-11-b",
+      "category": "Personajes",
+      "text": "¿Qué estudió esta científica?",
+      "options": [
+        "La radiactividad",
+        "Las vacunas",
+        "La electricidad",
+        "La genética"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-11.jpg"
+    },
+    {
+      "id": "personajes-11-c",
+      "category": "Personajes",
+      "text": "¿Qué elemento nombró en honor a su país?",
+      "options": [
+        "El polonio",
+        "El radio",
+        "El francio",
+        "El germanio"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-11.jpg"
+    },
+    {
+      "id": "personajes-12-a",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Frédéric Chopin"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-12.jpg"
+    },
+    {
+      "id": "personajes-12-b",
+      "category": "Personajes",
+      "text": "Este compositor siguió componiendo aunque se quedó sordo. ¿Quién es?",
+      "options": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Frédéric Chopin",
+        "Georg Friedrich Händel"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-12.jpg"
+    },
+    {
+      "id": "personajes-12-c",
+      "category": "Personajes",
+      "text": "¿Cuántas sinfonías compuso?",
+      "options": [
+        "Nueve",
+        "Cinco",
+        "Doce",
+        "Cuarenta y una"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-12.jpg"
+    },
+    {
+      "id": "personajes-13-a",
+      "category": "Personajes",
+      "text": "¿Qué comenzó este cura en 1810?",
+      "options": [
+        "La Independencia de México",
+        "La Guerra de Reforma",
+        "La Revolución mexicana",
+        "La Guerra de los Pasteles"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-13.jpg"
+    },
+    {
+      "id": "personajes-13-b",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Miguel Hidalgo",
+        "José María Morelos",
+        "Ignacio Allende",
+        "Vicente Guerrero"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-13.jpg"
+    },
+    {
+      "id": "personajes-13-c",
+      "category": "Personajes",
+      "text": "¿En qué pueblo dio el Grito de Independencia?",
+      "options": [
+        "Dolores",
+        "Querétaro",
+        "San Miguel el Grande",
+        "Guanajuato"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-13.jpg"
+    },
+    {
+      "id": "personajes-14-a",
+      "category": "Personajes",
+      "text": "¿Qué ley describió este científico?",
+      "options": [
+        "La gravitación universal",
+        "La relatividad",
+        "La evolución",
+        "La conservación de la masa"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-14.jpg"
+    },
+    {
+      "id": "personajes-14-b",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "René Descartes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-14.jpg"
+    },
+    {
+      "id": "personajes-15-a",
+      "category": "Personajes",
+      "text": "¿Quién es este compositor?",
+      "options": [
+        "Wolfgang Amadeus Mozart",
+        "Joseph Haydn",
+        "Johann Sebastian Bach",
+        "Antonio Salieri"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-15.jpg"
+    },
+    {
+      "id": "personajes-15-b",
+      "category": "Personajes",
+      "text": "¿En qué ciudad nació este compositor?",
+      "options": [
+        "Salzburgo",
+        "Viena",
+        "Berlín",
+        "Praga"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-15.jpg"
+    },
+    {
+      "id": "personajes-16-a",
+      "category": "Personajes",
+      "text": "¿Quién es este inventor?",
+      "options": [
+        "Nikola Tesla",
+        "Thomas Edison",
+        "Guglielmo Marconi",
+        "Alexander Graham Bell"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-16.jpg"
+    },
+    {
+      "id": "personajes-16-b",
+      "category": "Personajes",
+      "text": "¿Qué tipo de corriente eléctrica defendió frente a Edison?",
+      "options": [
+        "La alterna",
+        "La directa",
+        "La estática",
+        "La solar"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-16.jpg"
+    },
+    {
+      "id": "personajes-17-a",
+      "category": "Personajes",
+      "text": "¿Qué instrumento perfeccionó este científico para estudiar el cielo?",
+      "options": [
+        "El telescopio",
+        "El microscopio",
+        "El barómetro",
+        "El sextante"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-17.jpg"
+    },
+    {
+      "id": "personajes-17-b",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Galileo Galilei",
+        "Nicolás Copérnico",
+        "Johannes Kepler",
+        "Tycho Brahe"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-17.jpg"
+    },
+    {
+      "id": "personajes-18-a",
+      "category": "Personajes",
+      "text": "¿Qué país lleva el nombre de este libertador?",
+      "options": [
+        "Bolivia",
+        "Venezuela",
+        "Colombia",
+        "Ecuador"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-18.jpg"
+    },
+    {
+      "id": "personajes-18-b",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Simón Bolívar",
+        "José de San Martín",
+        "Bernardo O'Higgins",
+        "Francisco de Miranda"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-18.jpg"
+    },
+    {
+      "id": "personajes-19-a",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "La reina Victoria",
+        "Isabel I",
+        "María Antonieta",
+        "Catalina la Grande"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-19.jpg"
+    },
+    {
+      "id": "personajes-19-b",
+      "category": "Personajes",
+      "text": "¿Cuántos años reinó?",
+      "options": [
+        "63",
+        "45",
+        "50",
+        "70"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-19.jpg"
+    },
+    {
+      "id": "personajes-20-a",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Ulysses S. Grant",
+        "Thomas Jefferson"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-20.jpg"
+    },
+    {
+      "id": "personajes-20-b",
+      "category": "Personajes",
+      "text": "¿Qué abolió en Estados Unidos?",
+      "options": [
+        "La esclavitud",
+        "La monarquía",
+        "La pena de muerte",
+        "El trabajo infantil"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-20.jpg"
+    },
+    {
+      "id": "personajes-21-a",
+      "category": "Personajes",
+      "text": "¿Quién es este inventor?",
+      "options": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Alexander Graham Bell",
+        "Henry Ford"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-21.jpg"
+    },
+    {
+      "id": "personajes-21-b",
+      "category": "Personajes",
+      "text": "¿Qué inventó?",
+      "options": [
+        "El fonógrafo",
+        "El teléfono",
+        "La radio",
+        "El automóvil"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-21.jpg"
+    },
+    {
+      "id": "personajes-22-a",
+      "category": "Personajes",
+      "text": "¿Quién es esta pionera de la enfermería?",
+      "options": [
+        "Florence Nightingale",
+        "Clara Barton",
+        "Marie Curie",
+        "Ada Lovelace"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-22.jpg"
+    },
+    {
+      "id": "personajes-22-b",
+      "category": "Personajes",
+      "text": "¿En qué guerra se hizo famosa?",
+      "options": [
+        "La de Crimea",
+        "La Primera Guerra Mundial",
+        "La Guerra Civil de Estados Unidos",
+        "La de los bóers"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-22.jpg"
+    },
+    {
+      "id": "personajes-23-a",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Porfirio Díaz",
+        "Benito Juárez",
+        "Venustiano Carranza",
+        "Victoriano Huerta"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-23.jpg"
+    },
+    {
+      "id": "personajes-23-b",
+      "category": "Personajes",
+      "text": "¿En qué ciudad murió en el exilio?",
+      "options": [
+        "París",
+        "Madrid",
+        "La Habana",
+        "Nueva York"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-23.jpg"
+    },
+    {
+      "id": "personajes-24-a",
+      "category": "Personajes",
+      "text": "¿Qué reina egipcia representa este busto?",
+      "options": [
+        "Nefertiti",
+        "Cleopatra",
+        "Hatshepsut",
+        "Nefertari"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-24.jpg"
+    },
+    {
+      "id": "personajes-24-b",
+      "category": "Personajes",
+      "text": "¿En qué museo está?",
+      "options": [
+        "El Neues Museum de Berlín",
+        "El Museo Egipcio de El Cairo",
+        "El Louvre",
+        "El Museo Británico"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-24.jpg"
+    },
+    {
+      "id": "personajes-25-a",
+      "category": "Personajes",
+      "text": "Se cree que este es un autorretrato de...",
+      "options": [
+        "Leonardo da Vinci",
+        "Miguel Ángel",
+        "Galileo Galilei",
+        "Rafael"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-25.jpg"
+    },
+    {
+      "id": "personajes-25-b",
+      "category": "Personajes",
+      "text": "¿Cómo escribía este genio en sus cuadernos?",
+      "options": [
+        "En espejo, de derecha a izquierda",
+        "En código numérico",
+        "Solo en latín",
+        "Con la mano izquierda atada"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-25.jpg"
+    },
+    {
+      "id": "personajes-26-a",
+      "category": "Personajes",
+      "text": "¿Quién es?",
+      "options": [
+        "Sigmund Freud",
+        "Carl Jung",
+        "Iván Pávlov",
+        "Charles Darwin"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-26.jpg"
+    },
+    {
+      "id": "personajes-26-b",
+      "category": "Personajes",
+      "text": "¿Qué disciplina fundó?",
+      "options": [
+        "El psicoanálisis",
+        "La sociología",
+        "La genética",
+        "La antropología"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-26.jpg"
+    },
+    {
+      "id": "personajes-27-a",
+      "category": "Personajes",
+      "text": "¿Quién es, considerada la primera programadora?",
+      "options": [
+        "Ada Lovelace",
+        "Marie Curie",
+        "Florence Nightingale",
+        "Grace Hopper"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-27.jpg"
+    },
+    {
+      "id": "personajes-27-b",
+      "category": "Personajes",
+      "text": "¿Quién fue su padre?",
+      "options": [
+        "Lord Byron",
+        "Charles Dickens",
+        "Charles Babbage",
+        "Isaac Newton"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-27.jpg"
+    },
+    {
+      "id": "personajes-28-a",
+      "category": "Personajes",
+      "text": "Se dice que este retrato es de...",
+      "options": [
+        "Cristóbal Colón",
+        "Américo Vespucio",
+        "Hernán Cortés",
+        "Fernando de Magallanes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-28.jpg"
+    },
+    {
+      "id": "personajes-28-b",
+      "category": "Personajes",
+      "text": "¿Para qué reyes navegó?",
+      "options": [
+        "Los Reyes Católicos",
+        "Carlos V",
+        "Felipe II",
+        "Manuel I de Portugal"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/personajes-28.jpg"
+    },
+    {
+      "id": "lugares-01-a",
+      "category": "Lugares",
+      "text": "¿Qué lugar es?",
+      "options": [
+        "Chichén Itzá",
+        "Teotihuacán",
+        "Palenque",
+        "Tulum"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-01.jpg"
+    },
+    {
+      "id": "lugares-01-b",
+      "category": "Lugares",
+      "text": "¿En qué estado de México está?",
+      "options": [
+        "Yucatán",
+        "Quintana Roo",
+        "Campeche",
+        "Chiapas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-01.jpg"
+    },
+    {
+      "id": "lugares-01-c",
+      "category": "Lugares",
+      "text": "¿Cómo se llama esta pirámide?",
+      "options": [
+        "El Castillo, o templo de Kukulcán",
+        "El Templo de las Inscripciones",
+        "La Pirámide del Sol",
+        "El Templo del Gran Jaguar"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-01.jpg"
+    },
+    {
+      "id": "lugares-01-d",
+      "category": "Lugares",
+      "text": "¿Qué se ve en esta pirámide en los equinoccios?",
+      "options": [
+        "La sombra de una serpiente bajando por la escalinata",
+        "Un eclipse sobre la cima",
+        "Un arcoíris sobre el templo",
+        "La pirámide se ilumina de rojo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-01.jpg"
+    },
+    {
+      "id": "lugares-02-a",
+      "category": "Lugares",
+      "text": "¿Qué lugar es?",
+      "options": [
+        "Machu Picchu",
+        "Tikal",
+        "Teotihuacán",
+        "Petra"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-02.jpg"
+    },
+    {
+      "id": "lugares-02-b",
+      "category": "Lugares",
+      "text": "¿En qué país está?",
+      "options": [
+        "Perú",
+        "Bolivia",
+        "Ecuador",
+        "Chile"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-02.jpg"
+    },
+    {
+      "id": "lugares-02-c",
+      "category": "Lugares",
+      "text": "¿Qué civilización lo construyó?",
+      "options": [
+        "La inca",
+        "La maya",
+        "La mexica",
+        "La olmeca"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-02.jpg"
+    },
+    {
+      "id": "lugares-03-a",
+      "category": "Lugares",
+      "text": "¿Qué edificio es?",
+      "options": [
+        "El Taj Mahal",
+        "La Mezquita Azul",
+        "La Alhambra",
+        "El Palacio de Potala"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-03.jpg"
+    },
+    {
+      "id": "lugares-03-b",
+      "category": "Lugares",
+      "text": "¿Para qué se construyó?",
+      "options": [
+        "Como mausoleo para la esposa de un emperador",
+        "Como palacio de un rey",
+        "Como templo hindú",
+        "Como fuerte militar"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-03.jpg"
+    },
+    {
+      "id": "lugares-03-c",
+      "category": "Lugares",
+      "text": "¿En qué ciudad está?",
+      "options": [
+        "Agra",
+        "Nueva Delhi",
+        "Bombay",
+        "Jaipur"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-03.jpg"
+    },
+    {
+      "id": "lugares-04-a",
+      "category": "Lugares",
+      "text": "¿Qué lugar es?",
+      "options": [
+        "Petra",
+        "Luxor",
+        "Persépolis",
+        "Palmira"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-04.jpg"
+    },
+    {
+      "id": "lugares-04-b",
+      "category": "Lugares",
+      "text": "¿En qué país está?",
+      "options": [
+        "Jordania",
+        "Egipto",
+        "Siria",
+        "Irán"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-04.jpg"
+    },
+    {
+      "id": "lugares-04-c",
+      "category": "Lugares",
+      "text": "¿Cómo se conoce este edificio tallado en la roca?",
+      "options": [
+        "El Tesoro",
+        "El Monasterio de Santa Catalina",
+        "El templo de Abu Simbel",
+        "La tumba de Tutankamón"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-04.jpg"
+    },
+    {
+      "id": "lugares-05-a",
+      "category": "Lugares",
+      "text": "¿Qué es?",
+      "options": [
+        "La Gran Muralla China",
+        "La muralla de Adriano",
+        "La muralla de Ávila",
+        "El muro de Berlín"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-05.jpg"
+    },
+    {
+      "id": "lugares-05-b",
+      "category": "Lugares",
+      "text": "¿Contra quiénes se construyó principalmente?",
+      "options": [
+        "Los pueblos nómadas del norte",
+        "Los invasores japoneses",
+        "Los ejércitos de la India",
+        "Los piratas del mar"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-05.jpg"
+    },
+    {
+      "id": "lugares-06-a",
+      "category": "Lugares",
+      "text": "¿Qué edificio es?",
+      "options": [
+        "El Coliseo",
+        "El Partenón",
+        "El Panteón",
+        "El Circo Máximo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-06.jpg"
+    },
+    {
+      "id": "lugares-06-b",
+      "category": "Lugares",
+      "text": "¿Qué se hacía aquí?",
+      "options": [
+        "Combates de gladiadores",
+        "Carreras de carros",
+        "Juicios",
+        "Asambleas del Senado"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-06.jpg"
+    },
+    {
+      "id": "lugares-06-c",
+      "category": "Lugares",
+      "text": "¿Cuál era su nombre original?",
+      "options": [
+        "Anfiteatro Flavio",
+        "Teatro de Pompeyo",
+        "Foro de Trajano",
+        "Circo de Nerón"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-06.jpg"
+    },
+    {
+      "id": "lugares-07-a",
+      "category": "Lugares",
+      "text": "¿En qué isla están estas estatuas?",
+      "options": [
+        "Isla de Pascua",
+        "Hawái",
+        "Tahití",
+        "Galápagos"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-07.jpg"
+    },
+    {
+      "id": "lugares-07-b",
+      "category": "Lugares",
+      "text": "¿Cómo se llaman estas estatuas?",
+      "options": [
+        "Moáis",
+        "Tikis",
+        "Tótems",
+        "Atlantes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-07.jpg"
+    },
+    {
+      "id": "lugares-07-c",
+      "category": "Lugares",
+      "text": "¿A qué país pertenece la isla donde están?",
+      "options": [
+        "Chile",
+        "Perú",
+        "Ecuador",
+        "Francia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-07.jpg"
+    },
+    {
+      "id": "lugares-08-a",
+      "category": "Lugares",
+      "text": "¿Qué templo es?",
+      "options": [
+        "Angkor Wat",
+        "Borobudur",
+        "Wat Arun",
+        "Bagan"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-08.jpg"
+    },
+    {
+      "id": "lugares-08-b",
+      "category": "Lugares",
+      "text": "¿En qué país está?",
+      "options": [
+        "Camboya",
+        "Tailandia",
+        "Vietnam",
+        "Indonesia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-08.jpg"
+    },
+    {
+      "id": "lugares-09-a",
+      "category": "Lugares",
+      "text": "¿En qué país está este monumento?",
+      "options": [
+        "Inglaterra",
+        "Irlanda",
+        "Escocia",
+        "Francia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-09.jpg"
+    },
+    {
+      "id": "lugares-09-b",
+      "category": "Lugares",
+      "text": "¿Qué lugar es?",
+      "options": [
+        "Stonehenge",
+        "Carnac",
+        "Newgrange",
+        "Avebury"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-09.jpg"
+    },
+    {
+      "id": "lugares-10-a",
+      "category": "Lugares",
+      "text": "¿En qué ciudad está esta estatua?",
+      "options": [
+        "Río de Janeiro",
+        "São Paulo",
+        "Lisboa",
+        "Buenos Aires"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-10.jpg"
+    },
+    {
+      "id": "lugares-10-b",
+      "category": "Lugares",
+      "text": "¿Sobre qué cerro está?",
+      "options": [
+        "El Corcovado",
+        "El Pan de Azúcar",
+        "El cerro Santa Lucía",
+        "El cerro de la Silla"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-10.jpg"
+    },
+    {
+      "id": "lugares-11-a",
+      "category": "Lugares",
+      "text": "¿Qué castillo es?",
+      "options": [
+        "Neuschwanstein",
+        "Versalles",
+        "Windsor",
+        "Chambord"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-11.jpg"
+    },
+    {
+      "id": "lugares-11-b",
+      "category": "Lugares",
+      "text": "¿Qué castillo famoso se inspiró en este?",
+      "options": [
+        "El de la Bella Durmiente en Disneyland",
+        "Hogwarts",
+        "El de Shrek",
+        "El de Frozen"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-11.jpg"
+    },
+    {
+      "id": "lugares-11-c",
+      "category": "Lugares",
+      "text": "¿En qué país está?",
+      "options": [
+        "Alemania",
+        "Austria",
+        "Suiza",
+        "Francia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-11.jpg"
+    },
+    {
+      "id": "lugares-12-a",
+      "category": "Lugares",
+      "text": "¿En qué ciudad está esta estatua?",
+      "options": [
+        "Nueva York",
+        "Washington",
+        "Boston",
+        "París"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-12.jpg"
+    },
+    {
+      "id": "lugares-12-b",
+      "category": "Lugares",
+      "text": "¿Qué país se la regaló a Estados Unidos?",
+      "options": [
+        "Francia",
+        "Inglaterra",
+        "España",
+        "Italia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-12.jpg"
+    },
+    {
+      "id": "lugares-12-c",
+      "category": "Lugares",
+      "text": "¿Qué lleva en la mano izquierda?",
+      "options": [
+        "Una tablilla con la fecha de la independencia",
+        "Un libro abierto",
+        "Una espada",
+        "Una corona de laurel"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-12.jpg"
+    },
+    {
+      "id": "lugares-13-a",
+      "category": "Lugares",
+      "text": "¿En qué país están estas pirámides?",
+      "options": [
+        "Egipto",
+        "México",
+        "Sudán",
+        "Perú"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-13.jpg"
+    },
+    {
+      "id": "lugares-13-b",
+      "category": "Lugares",
+      "text": "¿Cómo se llama el lugar donde están?",
+      "options": [
+        "Guiza",
+        "Luxor",
+        "Saqqara",
+        "Abu Simbel"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-13.jpg"
+    },
+    {
+      "id": "lugares-13-c",
+      "category": "Lugares",
+      "text": "¿Para qué faraón se construyó la Gran Pirámide?",
+      "options": [
+        "Keops",
+        "Ramsés II",
+        "Tutankamón",
+        "Kefrén"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-13.jpg"
+    },
+    {
+      "id": "lugares-14-a",
+      "category": "Lugares",
+      "text": "¿Qué lugar es?",
+      "options": [
+        "Teotihuacán",
+        "Chichén Itzá",
+        "Tikal",
+        "Monte Albán"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-14.jpg"
+    },
+    {
+      "id": "lugares-14-b",
+      "category": "Lugares",
+      "text": "¿Cómo se llama esta pirámide?",
+      "options": [
+        "Pirámide del Sol",
+        "Pirámide de la Luna",
+        "Templo de Kukulcán",
+        "Pirámide de los Nichos"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-14.jpg"
+    },
+    {
+      "id": "lugares-14-c",
+      "category": "Lugares",
+      "text": "¿Qué significa «Teotihuacán» en náhuatl?",
+      "options": [
+        "Lugar donde los hombres se convierten en dioses",
+        "Ciudad del sol",
+        "Montaña sagrada",
+        "Lugar de serpientes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-14.jpg"
+    },
+    {
+      "id": "lugares-15-a",
+      "category": "Lugares",
+      "text": "¿En qué ciudad está este puente?",
+      "options": [
+        "Londres",
+        "París",
+        "Ámsterdam",
+        "Praga"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-15.jpg"
+    },
+    {
+      "id": "lugares-15-b",
+      "category": "Lugares",
+      "text": "¿Cómo se llama?",
+      "options": [
+        "Tower Bridge",
+        "London Bridge",
+        "Puente de Westminster",
+        "Puente del Milenio"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-15.jpg"
+    },
+    {
+      "id": "lugares-16-a",
+      "category": "Lugares",
+      "text": "¿En qué ciudad está este puente?",
+      "options": [
+        "San Francisco",
+        "Nueva York",
+        "Los Ángeles",
+        "Seattle"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-16.jpg"
+    },
+    {
+      "id": "lugares-16-b",
+      "category": "Lugares",
+      "text": "¿Cómo se llama este puente?",
+      "options": [
+        "Golden Gate",
+        "Puente de Brooklyn",
+        "Bay Bridge",
+        "Puente Verrazzano"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-16.jpg"
+    },
+    {
+      "id": "lugares-17-a",
+      "category": "Lugares",
+      "text": "¿Qué lugar es?",
+      "options": [
+        "Mont-Saint-Michel",
+        "Carcasona",
+        "Saint-Malo",
+        "Montserrat"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-17.jpg"
+    },
+    {
+      "id": "lugares-17-b",
+      "category": "Lugares",
+      "text": "¿En qué país está?",
+      "options": [
+        "Francia",
+        "Inglaterra",
+        "Irlanda",
+        "España"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-17.jpg"
+    },
+    {
+      "id": "lugares-17-c",
+      "category": "Lugares",
+      "text": "¿Qué pasa con la marea alta?",
+      "options": [
+        "Lo deja rodeado de agua",
+        "Lo cubre por completo",
+        "No le llega nunca",
+        "Se congela alrededor"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-17.jpg"
+    },
+    {
+      "id": "lugares-18-a",
+      "category": "Lugares",
+      "text": "¿En qué país está esta roca?",
+      "options": [
+        "Australia",
+        "Estados Unidos",
+        "Sudáfrica",
+        "Argentina"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-18.jpg"
+    },
+    {
+      "id": "lugares-18-b",
+      "category": "Lugares",
+      "text": "¿Cómo se llama?",
+      "options": [
+        "Uluru",
+        "Monument Valley",
+        "El Peñón de Gibraltar",
+        "La montaña de la Mesa"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-18.jpg"
+    },
+    {
+      "id": "lugares-19-a",
+      "category": "Lugares",
+      "text": "¿En qué ciudad está este edificio?",
+      "options": [
+        "Estambul",
+        "Atenas",
+        "El Cairo",
+        "Jerusalén"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-19.jpg"
+    },
+    {
+      "id": "lugares-19-b",
+      "category": "Lugares",
+      "text": "¿Qué edificio es?",
+      "options": [
+        "Santa Sofía",
+        "La Mezquita Azul",
+        "La Mezquita de Omar",
+        "La Alhambra"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-19.jpg"
+    },
+    {
+      "id": "lugares-20-a",
+      "category": "Lugares",
+      "text": "¿Qué edificio es?",
+      "options": [
+        "El Palacio de Bellas Artes",
+        "El Palacio Nacional",
+        "La Catedral Metropolitana",
+        "El Castillo de Chapultepec"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-20.jpg"
+    },
+    {
+      "id": "lugares-20-b",
+      "category": "Lugares",
+      "text": "¿De qué material es su fachada?",
+      "options": [
+        "Mármol",
+        "Cantera rosa",
+        "Tezontle",
+        "Ladrillo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-20.jpg"
+    },
+    {
+      "id": "lugares-20-c",
+      "category": "Lugares",
+      "text": "¿Qué mural de Diego Rivera está adentro?",
+      "options": [
+        "El hombre controlador del universo",
+        "Sueño de una tarde dominical en la Alameda Central",
+        "Epopeya del pueblo mexicano",
+        "El agua, origen de la vida"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-20.jpg"
+    },
+    {
+      "id": "lugares-21-a",
+      "category": "Lugares",
+      "text": "¿En qué ciudad está este templo?",
+      "options": [
+        "Barcelona",
+        "Madrid",
+        "Valencia",
+        "Sevilla"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-21.jpg"
+    },
+    {
+      "id": "lugares-21-b",
+      "category": "Lugares",
+      "text": "¿Qué templo es?",
+      "options": [
+        "La Sagrada Familia",
+        "Notre Dame",
+        "La catedral de Colonia",
+        "La catedral de Milán"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-21.jpg"
+    },
+    {
+      "id": "lugares-21-c",
+      "category": "Lugares",
+      "text": "¿Quién lo diseñó?",
+      "options": [
+        "Antoni Gaudí",
+        "Le Corbusier",
+        "Santiago Calatrava",
+        "Frank Gehry"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-21.jpg"
+    },
+    {
+      "id": "lugares-22-a",
+      "category": "Lugares",
+      "text": "¿En qué país está esta torre?",
+      "options": [
+        "Italia",
+        "Francia",
+        "España",
+        "Grecia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-22.jpg"
+    },
+    {
+      "id": "lugares-22-b",
+      "category": "Lugares",
+      "text": "¿Qué es en realidad esta torre?",
+      "options": [
+        "El campanario de la catedral",
+        "Un faro",
+        "Una torre de vigilancia",
+        "Un observatorio"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-22.jpg"
+    },
+    {
+      "id": "lugares-23-a",
+      "category": "Lugares",
+      "text": "¿Qué lugar es?",
+      "options": [
+        "La Alhambra",
+        "El Alcázar de Sevilla",
+        "La Mezquita de Córdoba",
+        "El Escorial"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-23.jpg"
+    },
+    {
+      "id": "lugares-23-b",
+      "category": "Lugares",
+      "text": "¿En qué ciudad está?",
+      "options": [
+        "Granada",
+        "Sevilla",
+        "Córdoba",
+        "Toledo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-23.jpg"
+    },
+    {
+      "id": "lugares-24-a",
+      "category": "Lugares",
+      "text": "¿En qué ciudad está esta catedral?",
+      "options": [
+        "Moscú",
+        "San Petersburgo",
+        "Kiev",
+        "Estambul"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-24.jpg"
+    },
+    {
+      "id": "lugares-24-b",
+      "category": "Lugares",
+      "text": "¿En qué plaza está?",
+      "options": [
+        "La Plaza Roja",
+        "La Plaza del Palacio",
+        "La Plaza de la Revolución",
+        "La Plaza Pushkin"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-24.jpg"
+    },
+    {
+      "id": "lugares-24-c",
+      "category": "Lugares",
+      "text": "¿Cómo se llama?",
+      "options": [
+        "Catedral de San Basilio",
+        "Catedral de Cristo Salvador",
+        "Catedral de San Isaac",
+        "Iglesia de la Sangre Derramada"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-24.jpg"
+    },
+    {
+      "id": "lugares-25-a",
+      "category": "Lugares",
+      "text": "¿En qué ciudad está este edificio?",
+      "options": [
+        "Sídney",
+        "Melbourne",
+        "Auckland",
+        "Ciudad del Cabo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-25.jpg"
+    },
+    {
+      "id": "lugares-25-b",
+      "category": "Lugares",
+      "text": "¿Quién lo diseñó?",
+      "options": [
+        "Jørn Utzon",
+        "Frank Gehry",
+        "Oscar Niemeyer",
+        "Renzo Piano"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/lugares-25.jpg"
+    },
+    {
+      "id": "platillos-01-a",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Chiles en nogada",
+        "Chiles rellenos",
+        "Enchiladas",
+        "Mole verde"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-01.jpg"
+    },
+    {
+      "id": "platillos-01-b",
+      "category": "Platillos",
+      "text": "¿En qué estado se originó?",
+      "options": [
+        "Puebla",
+        "Oaxaca",
+        "Jalisco",
+        "Yucatán"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-01.jpg"
+    },
+    {
+      "id": "platillos-01-c",
+      "category": "Platillos",
+      "text": "¿En qué temporada se come?",
+      "options": [
+        "Agosto y septiembre",
+        "Diciembre",
+        "Semana Santa",
+        "Todo el año igual"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-01.jpg"
+    },
+    {
+      "id": "platillos-01-d",
+      "category": "Platillos",
+      "text": "¿De qué está hecha la salsa blanca?",
+      "options": [
+        "Nuez de Castilla",
+        "Crema y queso",
+        "Almendra",
+        "Coco"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-01.jpg"
+    },
+    {
+      "id": "platillos-02-a",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Mole poblano",
+        "Pipián",
+        "Adobo",
+        "Mole verde"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-02.jpg"
+    },
+    {
+      "id": "platillos-02-b",
+      "category": "Platillos",
+      "text": "¿Qué ingrediente dulce lleva este mole?",
+      "options": [
+        "Chocolate",
+        "Cajeta",
+        "Leche condensada",
+        "Mermelada"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-02.jpg"
+    },
+    {
+      "id": "platillos-02-c",
+      "category": "Platillos",
+      "text": "Según la leyenda, ¿en qué convento de Puebla se inventó?",
+      "options": [
+        "Santa Rosa",
+        "Santa Mónica",
+        "San Francisco",
+        "Santo Domingo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-02.jpg"
+    },
+    {
+      "id": "platillos-03-a",
+      "category": "Platillos",
+      "text": "¿Qué tacos son?",
+      "options": [
+        "Al pastor",
+        "De suadero",
+        "De carnitas",
+        "De barbacoa"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-03.jpg"
+    },
+    {
+      "id": "platillos-03-b",
+      "category": "Platillos",
+      "text": "¿Qué fruta se pone arriba del trompo?",
+      "options": [
+        "Piña",
+        "Mango",
+        "Papaya",
+        "Naranja"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-03.jpg"
+    },
+    {
+      "id": "platillos-03-c",
+      "category": "Platillos",
+      "text": "¿De qué cocina viene la idea del trompo?",
+      "options": [
+        "De la libanesa",
+        "De la china",
+        "De la española",
+        "De la italiana"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-03.jpg"
+    },
+    {
+      "id": "platillos-04-a",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Pozole",
+        "Menudo",
+        "Birria",
+        "Caldo tlalpeño"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-04.jpg"
+    },
+    {
+      "id": "platillos-04-b",
+      "category": "Platillos",
+      "text": "¿Qué grano lleva?",
+      "options": [
+        "Maíz cacahuazintle",
+        "Garbanzo",
+        "Arroz",
+        "Frijol"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-04.jpg"
+    },
+    {
+      "id": "platillos-04-c",
+      "category": "Platillos",
+      "text": "¿Qué significa «pozolli» en náhuatl?",
+      "options": [
+        "Espumoso",
+        "Caliente",
+        "Sagrado",
+        "Rojo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-04.jpg"
+    },
+    {
+      "id": "platillos-05-a",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Cochinita pibil",
+        "Carnitas",
+        "Barbacoa",
+        "Birria"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-05.jpg"
+    },
+    {
+      "id": "platillos-05-b",
+      "category": "Platillos",
+      "text": "¿De qué estado es típico?",
+      "options": [
+        "Yucatán",
+        "Michoacán",
+        "Jalisco",
+        "Sonora"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-05.jpg"
+    },
+    {
+      "id": "platillos-05-c",
+      "category": "Platillos",
+      "text": "¿Qué condimento le da su color rojo?",
+      "options": [
+        "Achiote",
+        "Chile guajillo",
+        "Pimentón",
+        "Jamaica"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-05.jpg"
+    },
+    {
+      "id": "platillos-05-d",
+      "category": "Platillos",
+      "text": "¿Qué significa «pib» en maya?",
+      "options": [
+        "Horno bajo tierra",
+        "Cerdo",
+        "Picante",
+        "Hoja de plátano"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-05.jpg"
+    },
+    {
+      "id": "platillos-06-a",
+      "category": "Platillos",
+      "text": "¿Qué son?",
+      "options": [
+        "Tamales",
+        "Enchiladas",
+        "Burritos",
+        "Sopes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-06.jpg"
+    },
+    {
+      "id": "platillos-06-b",
+      "category": "Platillos",
+      "text": "¿En qué fecha es tradición comer tamales en México?",
+      "options": [
+        "El 2 de febrero, Día de la Candelaria",
+        "El 16 de septiembre",
+        "El 2 de noviembre",
+        "El 25 de diciembre"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-06.jpg"
+    },
+    {
+      "id": "platillos-07-a",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Paella",
+        "Risotto",
+        "Arroz a la mexicana",
+        "Jambalaya"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-07.jpg"
+    },
+    {
+      "id": "platillos-07-b",
+      "category": "Platillos",
+      "text": "¿De qué región de España es?",
+      "options": [
+        "Valencia",
+        "Madrid",
+        "Andalucía",
+        "Cataluña"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-07.jpg"
+    },
+    {
+      "id": "platillos-07-c",
+      "category": "Platillos",
+      "text": "¿Qué especia le da su color amarillo?",
+      "options": [
+        "Azafrán",
+        "Comino",
+        "Pimienta",
+        "Canela"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-07.jpg"
+    },
+    {
+      "id": "platillos-08-a",
+      "category": "Platillos",
+      "text": "¿Qué es?",
+      "options": [
+        "Sushi",
+        "Ceviche",
+        "Dim sum",
+        "Kimchi"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-08.jpg"
+    },
+    {
+      "id": "platillos-08-b",
+      "category": "Platillos",
+      "text": "¿Cómo se llama este sushi, con el pescado encima del arroz?",
+      "options": [
+        "Nigiri",
+        "Maki",
+        "Temaki",
+        "Sashimi"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-08.jpg"
+    },
+    {
+      "id": "platillos-09-a",
+      "category": "Platillos",
+      "text": "¿De qué país es este platillo?",
+      "options": [
+        "Japón",
+        "Corea",
+        "Vietnam",
+        "Tailandia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-09.jpg"
+    },
+    {
+      "id": "platillos-09-b",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Ramen",
+        "Pho",
+        "Pad thai",
+        "Udon"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-09.jpg"
+    },
+    {
+      "id": "platillos-10-a",
+      "category": "Platillos",
+      "text": "¿Qué pizza es?",
+      "options": [
+        "Margarita",
+        "Pepperoni",
+        "Hawaiana",
+        "Cuatro quesos"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-10.jpg"
+    },
+    {
+      "id": "platillos-10-b",
+      "category": "Platillos",
+      "text": "¿Qué representan sus colores?",
+      "options": [
+        "La bandera de Italia",
+        "La bandera de México",
+        "Las estaciones del año",
+        "Nada en especial"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-10.jpg"
+    },
+    {
+      "id": "platillos-10-c",
+      "category": "Platillos",
+      "text": "¿En honor a quién se le puso su nombre?",
+      "options": [
+        "A una reina de Italia",
+        "A la hija del pizzero",
+        "A una actriz",
+        "A una santa"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-10.jpg"
+    },
+    {
+      "id": "platillos-11-a",
+      "category": "Platillos",
+      "text": "¿Qué pan es?",
+      "options": [
+        "Cuernito",
+        "Bagel",
+        "Concha",
+        "Brioche"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-11.jpg"
+    },
+    {
+      "id": "platillos-11-b",
+      "category": "Platillos",
+      "text": "¿En qué país había un pan parecido antes que en Francia, el kipferl?",
+      "options": [
+        "Austria",
+        "Alemania",
+        "Italia",
+        "Suiza"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-11.jpg"
+    },
+    {
+      "id": "platillos-12-a",
+      "category": "Platillos",
+      "text": "¿Qué son?",
+      "options": [
+        "Falafel",
+        "Albóndigas",
+        "Croquetas",
+        "Buñuelos"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-12.jpg"
+    },
+    {
+      "id": "platillos-12-b",
+      "category": "Platillos",
+      "text": "¿De qué se hacen?",
+      "options": [
+        "De garbanzo o haba",
+        "De carne molida",
+        "De papa",
+        "De arroz"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-12.jpg"
+    },
+    {
+      "id": "platillos-13-a",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Ceviche",
+        "Aguachile",
+        "Cóctel de camarón",
+        "Pescado zarandeado"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-13.jpg"
+    },
+    {
+      "id": "platillos-13-b",
+      "category": "Platillos",
+      "text": "¿Qué «cuece» el pescado crudo en este platillo?",
+      "options": [
+        "El jugo de limón",
+        "El sol",
+        "La sal",
+        "El chile"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-13.jpg"
+    },
+    {
+      "id": "platillos-13-c",
+      "category": "Platillos",
+      "text": "¿Qué país lo declaró patrimonio cultural de la nación?",
+      "options": [
+        "Perú",
+        "México",
+        "Ecuador",
+        "Chile"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-13.jpg"
+    },
+    {
+      "id": "platillos-14-a",
+      "category": "Platillos",
+      "text": "Es el platillo nacional de...",
+      "options": [
+        "Brasil",
+        "Cuba",
+        "Colombia",
+        "Venezuela"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-14.jpg"
+    },
+    {
+      "id": "platillos-14-b",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Feijoada",
+        "Frijoles charros",
+        "Cassoulet",
+        "Fabada"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-14.jpg"
+    },
+    {
+      "id": "platillos-15-a",
+      "category": "Platillos",
+      "text": "¿De qué país es este platillo?",
+      "options": [
+        "Canadá",
+        "Estados Unidos",
+        "Bélgica",
+        "Francia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-15.jpg"
+    },
+    {
+      "id": "platillos-15-b",
+      "category": "Platillos",
+      "text": "¿Qué lleva encima de las papas?",
+      "options": [
+        "Queso fresco en grumos y gravy",
+        "Queso cheddar y tocino",
+        "Chili con carne",
+        "Mayonesa"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-15.jpg"
+    },
+    {
+      "id": "platillos-15-c",
+      "category": "Platillos",
+      "text": "¿Cómo se llama?",
+      "options": [
+        "Poutine",
+        "Chili fries",
+        "Patatas bravas",
+        "Salchipapas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-15.jpg"
+    },
+    {
+      "id": "platillos-16-a",
+      "category": "Platillos",
+      "text": "¿Qué postre es?",
+      "options": [
+        "Baklava",
+        "Strudel",
+        "Mil hojas",
+        "Churros"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-16.jpg"
+    },
+    {
+      "id": "platillos-16-b",
+      "category": "Platillos",
+      "text": "¿Con qué se endulza?",
+      "options": [
+        "Con almíbar o miel",
+        "Con cajeta",
+        "Con chocolate",
+        "Con azúcar glas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-16.jpg"
+    },
+    {
+      "id": "platillos-16-c",
+      "category": "Platillos",
+      "text": "¿De qué región es típico?",
+      "options": [
+        "Turquía y Medio Oriente",
+        "Italia",
+        "Francia",
+        "India"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-16.jpg"
+    },
+    {
+      "id": "platillos-17-a",
+      "category": "Platillos",
+      "text": "¿De qué país es este platillo?",
+      "options": [
+        "Tailandia",
+        "China",
+        "Vietnam",
+        "Japón"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-17.jpg"
+    },
+    {
+      "id": "platillos-17-b",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Pad thai",
+        "Chow mein",
+        "Ramen",
+        "Pho"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-17.jpg"
+    },
+    {
+      "id": "platillos-18-a",
+      "category": "Platillos",
+      "text": "¿De qué país es este platillo?",
+      "options": [
+        "Hungría",
+        "Alemania",
+        "Polonia",
+        "Rusia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-18.jpg"
+    },
+    {
+      "id": "platillos-18-b",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Gulash",
+        "Estofado irlandés",
+        "Chili con carne",
+        "Borsch"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-18.jpg"
+    },
+    {
+      "id": "platillos-18-c",
+      "category": "Platillos",
+      "text": "¿Qué especia lo caracteriza?",
+      "options": [
+        "Paprika",
+        "Cúrcuma",
+        "Canela",
+        "Comino"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-18.jpg"
+    },
+    {
+      "id": "platillos-19-a",
+      "category": "Platillos",
+      "text": "¿De qué país es típico este platillo?",
+      "options": [
+        "Reino Unido",
+        "Estados Unidos",
+        "Australia",
+        "Canadá"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-19.jpg"
+    },
+    {
+      "id": "platillos-19-b",
+      "category": "Platillos",
+      "text": "¿Qué se le pone tradicionalmente?",
+      "options": [
+        "Vinagre de malta",
+        "Salsa de soya",
+        "Mole",
+        "Crema agria"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-19.jpg"
+    },
+    {
+      "id": "platillos-20-a",
+      "category": "Platillos",
+      "text": "¿De qué país es?",
+      "options": [
+        "Corea",
+        "Japón",
+        "China",
+        "Vietnam"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-20.jpg"
+    },
+    {
+      "id": "platillos-20-b",
+      "category": "Platillos",
+      "text": "¿Qué es?",
+      "options": [
+        "Kimchi",
+        "Chucrut",
+        "Encurtido de chile",
+        "Ensalada de col"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-20.jpg"
+    },
+    {
+      "id": "platillos-20-c",
+      "category": "Platillos",
+      "text": "¿Cómo se prepara?",
+      "options": [
+        "Se fermenta",
+        "Se hornea",
+        "Se fríe",
+        "Se hierve"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-20.jpg"
+    },
+    {
+      "id": "platillos-21-a",
+      "category": "Platillos",
+      "text": "¿De qué países son típicas?",
+      "options": [
+        "Venezuela y Colombia",
+        "México y Guatemala",
+        "Perú y Bolivia",
+        "Argentina y Uruguay"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-21.jpg"
+    },
+    {
+      "id": "platillos-21-b",
+      "category": "Platillos",
+      "text": "¿Qué son?",
+      "options": [
+        "Arepas",
+        "Gorditas",
+        "Pupusas",
+        "Tortillas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-21.jpg"
+    },
+    {
+      "id": "platillos-22-a",
+      "category": "Platillos",
+      "text": "¿Qué son?",
+      "options": [
+        "Churros",
+        "Buñuelos",
+        "Donas",
+        "Banderillas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-22.jpg"
+    },
+    {
+      "id": "platillos-22-b",
+      "category": "Platillos",
+      "text": "¿Con qué bebida se acompañan tradicionalmente?",
+      "options": [
+        "Chocolate caliente",
+        "Café de olla",
+        "Atole",
+        "Leche fría"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-22.jpg"
+    },
+    {
+      "id": "platillos-22-c",
+      "category": "Platillos",
+      "text": "¿De qué país vienen?",
+      "options": [
+        "España",
+        "México",
+        "Portugal",
+        "Argentina"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-22.jpg"
+    },
+    {
+      "id": "platillos-23-a",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Fondue",
+        "Queso fundido",
+        "Raclette",
+        "Macarrones con queso"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-23.jpg"
+    },
+    {
+      "id": "platillos-23-b",
+      "category": "Platillos",
+      "text": "¿De qué país es típico?",
+      "options": [
+        "Suiza",
+        "Francia",
+        "Italia",
+        "Países Bajos"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-23.jpg"
+    },
+    {
+      "id": "platillos-24-a",
+      "category": "Platillos",
+      "text": "¿Cómo se llama este estilo de bocadillos chinos?",
+      "options": [
+        "Dim sum",
+        "Sushi",
+        "Tapas",
+        "Mezze"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-24.jpg"
+    },
+    {
+      "id": "platillos-24-b",
+      "category": "Platillos",
+      "text": "¿Qué relleno llevan estos har gow?",
+      "options": [
+        "Camarón",
+        "Cerdo",
+        "Pollo",
+        "Verduras"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-24.jpg"
+    },
+    {
+      "id": "platillos-25-a",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Chilaquiles",
+        "Enchiladas",
+        "Nachos",
+        "Entomatadas"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-25.jpg"
+    },
+    {
+      "id": "platillos-25-b",
+      "category": "Platillos",
+      "text": "¿De qué se hacen?",
+      "options": [
+        "De tortilla frita con salsa",
+        "De pan con salsa",
+        "De arroz con salsa",
+        "De papa con salsa"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-25.jpg"
+    },
+    {
+      "id": "platillos-25-c",
+      "category": "Platillos",
+      "text": "Su nombre viene del náhuatl. ¿Qué quiere decir?",
+      "options": [
+        "Quelites en chile",
+        "Tortilla mojada",
+        "Comida de pobres",
+        "Desayuno sagrado"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-25.jpg"
+    },
+    {
+      "id": "platillos-26-a",
+      "category": "Platillos",
+      "text": "¿Qué son?",
+      "options": [
+        "Pupusas",
+        "Gorditas",
+        "Arepas",
+        "Sopes"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-26.jpg"
+    },
+    {
+      "id": "platillos-26-b",
+      "category": "Platillos",
+      "text": "¿De qué país son el platillo nacional?",
+      "options": [
+        "El Salvador",
+        "Honduras",
+        "Guatemala",
+        "Nicaragua"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-26.jpg"
+    },
+    {
+      "id": "platillos-26-c",
+      "category": "Platillos",
+      "text": "¿Con qué se acompañan?",
+      "options": [
+        "Curtido de col",
+        "Guacamole",
+        "Frijoles charros",
+        "Pico de gallo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-26.jpg"
+    },
+    {
+      "id": "platillos-27-a",
+      "category": "Platillos",
+      "text": "¿Qué es?",
+      "options": [
+        "Tlayuda",
+        "Pizza",
+        "Sope",
+        "Tostada"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-27.jpg"
+    },
+    {
+      "id": "platillos-27-b",
+      "category": "Platillos",
+      "text": "¿De qué estado es típica?",
+      "options": [
+        "Oaxaca",
+        "Chiapas",
+        "Puebla",
+        "Guerrero"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-27.jpg"
+    },
+    {
+      "id": "platillos-27-c",
+      "category": "Platillos",
+      "text": "¿Qué grasa se le unta?",
+      "options": [
+        "Asiento",
+        "Mantequilla",
+        "Aceite de oliva",
+        "Mayonesa"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-27.jpg"
+    },
+    {
+      "id": "platillos-28-a",
+      "category": "Platillos",
+      "text": "¿Qué platillo es?",
+      "options": [
+        "Khachapuri",
+        "Pizza",
+        "Empanada",
+        "Calzone"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-28.jpg"
+    },
+    {
+      "id": "platillos-28-b",
+      "category": "Platillos",
+      "text": "¿De qué país es?",
+      "options": [
+        "Georgia",
+        "Turquía",
+        "Grecia",
+        "Armenia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true,
+      "image": "/pictures/imagenes/platillos-28.jpg"
+    }
+  ]
+}
