@@ -429,6 +429,108 @@
       "stealable": true
     },
     {
+      "id": "cultura-general-26",
+      "category": "Cultura general",
+      "text": "¿Cuántos años de matrimonio se celebran en unas bodas de oro?",
+      "options": [
+        "50",
+        "25",
+        "40",
+        "60"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "cultura-general-27",
+      "category": "Cultura general",
+      "text": "¿Cuántas cartas tiene una baraja inglesa sin comodines?",
+      "options": [
+        "52",
+        "48",
+        "54",
+        "40"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "cultura-general-28",
+      "category": "Cultura general",
+      "text": "¿Qué escritor ruso escribió «Crimen y castigo»?",
+      "options": [
+        "Fiódor Dostoievski",
+        "León Tolstói",
+        "Antón Chéjov",
+        "Nikolái Gógol"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "cultura-general-29",
+      "category": "Cultura general",
+      "text": "¿Qué escritora chilena fue la primera persona de América Latina en ganar el Premio Nobel de Literatura?",
+      "options": [
+        "Gabriela Mistral",
+        "Isabel Allende",
+        "María Luisa Bombal",
+        "Marcela Paz"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "cultura-general-30",
+      "category": "Cultura general",
+      "text": "¿Qué año representa el número romano MCMLXXXIV?",
+      "options": [
+        "1984",
+        "1964",
+        "1989",
+        "1934"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "cultura-general-31",
+      "category": "Cultura general",
+      "text": "¿Cuántas sílabas métricas tiene un verso alejandrino?",
+      "options": [
+        "14",
+        "11",
+        "12",
+        "8"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
       "id": "geografia-01",
       "category": "Geografía",
       "text": "¿Cuál es el río más largo de América del Sur?",
@@ -851,6 +953,108 @@
       ],
       "difficulty": 5,
       "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "geografia-26",
+      "category": "Geografía",
+      "text": "¿Cuál es el océano más grande del mundo?",
+      "options": [
+        "Pacífico",
+        "Atlántico",
+        "Índico",
+        "Ártico"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "geografia-27",
+      "category": "Geografía",
+      "text": "¿Qué río forma buena parte de la frontera entre México y Estados Unidos?",
+      "options": [
+        "Río Bravo",
+        "Río Colorado",
+        "Río Grijalva",
+        "Río Lerma"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "geografia-28",
+      "category": "Geografía",
+      "text": "¿En qué país está el monte Kilimanjaro?",
+      "options": [
+        "Tanzania",
+        "Kenia",
+        "Uganda",
+        "Etiopía"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "geografia-29",
+      "category": "Geografía",
+      "text": "¿Cuál es la capital de Turquía?",
+      "options": [
+        "Ankara",
+        "Estambul",
+        "Esmirna",
+        "Antalya"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "geografia-30",
+      "category": "Geografía",
+      "text": "¿Cuál es el país sin salida al mar más grande del mundo?",
+      "options": [
+        "Kazajistán",
+        "Mongolia",
+        "Chad",
+        "Bolivia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "geografia-31",
+      "category": "Geografía",
+      "text": "Contando sus territorios de ultramar, ¿qué país tiene más husos horarios?",
+      "options": [
+        "Francia",
+        "Rusia",
+        "Estados Unidos",
+        "Reino Unido"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 25,
       "stealable": true
     },
     {
@@ -1296,6 +1500,108 @@
       "stealable": true
     },
     {
+      "id": "historia-27",
+      "category": "Historia",
+      "text": "¿A qué insurgente se le conoce en México como «el Padre de la Patria»?",
+      "options": [
+        "Miguel Hidalgo",
+        "José María Morelos",
+        "Vicente Guerrero",
+        "Ignacio Allende"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "historia-28",
+      "category": "Historia",
+      "text": "¿En qué año comenzó la Revolución francesa?",
+      "options": [
+        "1789",
+        "1776",
+        "1799",
+        "1815"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "historia-29",
+      "category": "Historia",
+      "text": "¿Quién fue el primer presidente de México?",
+      "options": [
+        "Guadalupe Victoria",
+        "Agustín de Iturbide",
+        "Vicente Guerrero",
+        "Antonio López de Santa Anna"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "historia-30",
+      "category": "Historia",
+      "text": "¿Qué emperador gobernó México entre 1864 y 1867?",
+      "options": [
+        "Maximiliano de Habsburgo",
+        "Agustín de Iturbide",
+        "Napoleón III",
+        "Francisco José I"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "historia-31",
+      "category": "Historia",
+      "text": "¿En qué año se firmó la Carta Magna en Inglaterra?",
+      "options": [
+        "1215",
+        "1066",
+        "1348",
+        "1492"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "historia-32",
+      "category": "Historia",
+      "text": "La guerra de los Cien Años entre Francia e Inglaterra no duró cien años. ¿Cuántos duró en realidad?",
+      "options": [
+        "116",
+        "100",
+        "99",
+        "124"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 25,
+      "stealable": true
+    },
+    {
       "id": "ciencia-01",
       "category": "Ciencia",
       "text": "¿Cuál es el símbolo químico del oro?",
@@ -1721,6 +2027,108 @@
       "stealable": true
     },
     {
+      "id": "ciencia-26",
+      "category": "Ciencia",
+      "text": "¿Cuántas patas tiene un insecto adulto?",
+      "options": [
+        "6",
+        "8",
+        "4",
+        "10"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "ciencia-27",
+      "category": "Ciencia",
+      "text": "¿En qué parte de una célula animal se guarda la mayor parte del ADN?",
+      "options": [
+        "El núcleo",
+        "El ribosoma",
+        "La membrana celular",
+        "El aparato de Golgi"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "ciencia-28",
+      "category": "Ciencia",
+      "text": "¿Qué científico descubrió la penicilina en 1928?",
+      "options": [
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Jonas Salk"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "ciencia-29",
+      "category": "Ciencia",
+      "text": "¿Qué gas noble da el brillo rojo anaranjado de los letreros luminosos clásicos?",
+      "options": [
+        "Neón",
+        "Argón",
+        "Kriptón",
+        "Xenón"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "ciencia-30",
+      "category": "Ciencia",
+      "text": "¿Cuál es el hueso más pequeño del cuerpo humano?",
+      "options": [
+        "El estribo",
+        "El yunque",
+        "El martillo",
+        "Una falange del meñique"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "ciencia-31",
+      "category": "Ciencia",
+      "text": "¿Qué elemento químico tiene el símbolo W?",
+      "options": [
+        "Wolframio (tungsteno)",
+        "Vanadio",
+        "Osmio",
+        "Itrio"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
       "id": "musica-01",
       "category": "Música",
       "text": "¿Quién compuso la Novena Sinfonía, la del «Himno a la alegría»?",
@@ -2120,6 +2528,108 @@
         "Carlos Chávez",
         "Manuel M. Ponce",
         "José Pablo Moncayo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "musica-25",
+      "category": "Música",
+      "text": "¿Qué cantante es conocida como «la Reina del Pop»?",
+      "options": [
+        "Madonna",
+        "Lady Gaga",
+        "Britney Spears",
+        "Whitney Houston"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "musica-26",
+      "category": "Música",
+      "text": "¿Cuántas líneas tiene un pentagrama?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "musica-27",
+      "category": "Música",
+      "text": "¿Qué cantante mexicano grabó en 1991 el disco de boleros «Romance»?",
+      "options": [
+        "Luis Miguel",
+        "Cristian Castro",
+        "Alejandro Fernández",
+        "Emmanuel"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "musica-28",
+      "category": "Música",
+      "text": "¿Qué compositor mexicano escribió el vals «Sobre las olas»?",
+      "options": [
+        "Juventino Rosas",
+        "Agustín Lara",
+        "Ricardo Castro",
+        "Manuel M. Ponce"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "musica-29",
+      "category": "Música",
+      "text": "¿Quién compuso «Claro de luna», la pieza para piano de la «Suite bergamasque»?",
+      "options": [
+        "Claude Debussy",
+        "Erik Satie",
+        "Maurice Ravel",
+        "Frédéric Chopin"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 25,
+      "stealable": true
+    },
+    {
+      "id": "musica-30",
+      "category": "Música",
+      "text": "¿Quién compuso la canción «Cielito lindo»?",
+      "options": [
+        "Quirino Mendoza y Cortés",
+        "Agustín Lara",
+        "Manuel M. Ponce",
+        "Juventino Rosas"
       ],
       "correct": [
         0
@@ -2673,6 +3183,108 @@
       "stealable": true
     },
     {
+      "id": "deportes-26",
+      "category": "Deportes",
+      "text": "¿En qué deporte se juega con un disco de goma llamado «puck»?",
+      "options": [
+        "Hockey sobre hielo",
+        "Curling",
+        "Lacrosse",
+        "Críquet"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "deportes-27",
+      "category": "Deportes",
+      "text": "¿Qué selección ganó el Mundial de fútbol de Catar 2022?",
+      "options": [
+        "Argentina",
+        "Francia",
+        "Brasil",
+        "Croacia"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "deportes-28",
+      "category": "Deportes",
+      "text": "¿En qué país se celebraron los primeros Juegos Olímpicos modernos, en 1896?",
+      "options": [
+        "Grecia",
+        "Francia",
+        "Reino Unido",
+        "Estados Unidos"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "deportes-29",
+      "category": "Deportes",
+      "text": "¿Cuántos jugadores por equipo hay en la pista en el hockey sobre hielo, contando al portero?",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "11"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "deportes-30",
+      "category": "Deportes",
+      "text": "¿Cuántos jugadores por equipo hay en el agua en el waterpolo, contando al portero?",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "9"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "deportes-31",
+      "category": "Deportes",
+      "text": "¿En qué deporte ganó México sus primeras medallas de oro olímpicas, en Londres 1948?",
+      "options": [
+        "Equitación",
+        "Clavados",
+        "Boxeo",
+        "Atletismo"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 25,
+      "stealable": true
+    },
+    {
       "id": "cine-y-tv-avatar",
       "category": "Cine y TV",
       "text": "¿Cuál de estos personajes NO pertenece a la serie «Avatar: La leyenda de Aang»?",
@@ -2977,6 +3589,108 @@
       ],
       "difficulty": 5,
       "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "cine-y-tv-26",
+      "category": "Cine y TV",
+      "text": "¿Cómo se llama el muñeco de nieve de la película «Frozen»?",
+      "options": [
+        "Olaf",
+        "Sven",
+        "Kristoff",
+        "Hans"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 1,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "cine-y-tv-27",
+      "category": "Cine y TV",
+      "text": "¿Cómo se llama la ciudad donde vive Batman?",
+      "options": [
+        "Ciudad Gótica",
+        "Metrópolis",
+        "Ciudad Central",
+        "Star City"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 2,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "cine-y-tv-28",
+      "category": "Cine y TV",
+      "text": "¿Quién dirigió la película «Tiburón» (1975)?",
+      "options": [
+        "Steven Spielberg",
+        "George Lucas",
+        "Martin Scorsese",
+        "Francis Ford Coppola"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 3,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "cine-y-tv-29",
+      "category": "Cine y TV",
+      "text": "¿Qué actor mexicano interpreta a Cassian Andor en «Star Wars»?",
+      "options": [
+        "Diego Luna",
+        "Gael García Bernal",
+        "Demián Bichir",
+        "Tenoch Huerta"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 20,
+      "stealable": true
+    },
+    {
+      "id": "cine-y-tv-30",
+      "category": "Cine y TV",
+      "text": "¿Qué película surcoreana fue la primera en otro idioma que el inglés en ganar el Óscar a Mejor Película, en 2020?",
+      "options": [
+        "Parásitos",
+        "Old Boy",
+        "Minari",
+        "La doncella"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 4,
+      "timeLimitSec": 25,
+      "stealable": true
+    },
+    {
+      "id": "cine-y-tv-31",
+      "category": "Cine y TV",
+      "text": "¿Qué película de Luis Buñuel, de 1950, retrata a niños de la calle en la Ciudad de México?",
+      "options": [
+        "Los olvidados",
+        "Nosotros los pobres",
+        "Macario",
+        "Él"
+      ],
+      "correct": [
+        0
+      ],
+      "difficulty": 5,
+      "timeLimitSec": 25,
       "stealable": true
     }
   ]
